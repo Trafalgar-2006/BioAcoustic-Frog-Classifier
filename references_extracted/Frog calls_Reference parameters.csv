@@ -1,0 +1,250 @@
+Speceis,Low Freq (Hz),High Freq (Hz),Peak Freq (Hz),Call duration (s)
+Clinotarsus curtipes,348.341,1741.706,775.195,0.1436
+Clinotarsus curtipes,104.502,1497.867,344.531,0.184
+Clinotarsus curtipes,696.682,1741.706,861.328,0.2738
+Euphlyctis cyanophlyctis,1184.36,1706.872,1464.258,1.6688
+Euphlyctis cyanophlyctis,1184.36,1706.872,1464.258,1.6688
+Euphlyctis cyanophlyctis,1045.024,1567.536,1378.125,1.8883
+Euphlyctis cyanophlyctis,1045.024,1672.038,1378.125,2.1526
+Euphlyctis cyanophlyctis,1532.701,2351.303,1894.922,0.5318
+Euphlyctis cyanophlyctis,1532.701,2351.303,1894.922,0.5318
+Indosylvirana indica,592.18,4458.768,3359.18,0.0673
+Indosylvirana indica,731.517,4389.1,1033.594,0.0673
+Indosylvirana indica,627.014,4458.768,1033.594,0.0673
+Indosylvirana indica,661.848,4354.265,2670.117,0.0853
+Indosylvirana indica,627.014,4389.1,2756.25,0.0628
+Indosylvirana indica,627.014,4354.265,1033.594,0.0494
+Indosylvirana indica,661.848,4354.265,1033.594,0.0673
+Indosylvirana indica,592.18,4563.27,2670.117,0.0628
+Indosylvirana indica,696.682,4563.27,3359.18,0.0853
+Indosylvirana indica,696.682,4667.773,1033.594,0.0673
+Microhyla ornata,1637.204,4841.943,2239.453,2.392
+Microhyla sholigari,2264.218,4598.104,3273.047,0.9567
+Microhyla sholigari,2090.047,4145.261,3273.047,0.8392
+Microhyla sholigari,2229.384,4005.924,3273.047,1.1175
+Microhyla sholigari,2194.55,4214.929,3273.047,0.8303
+Microhyla sholigari,2473.223,3901.422,3186.914,1.3105
+Minervarya agricola,1045.024,3727.251,3273.047,2.4799
+Minervarya agricola,1305.467,1896.621,1550.391,3.6397
+Minervarya agricola,1305.467,1896.621,1550.391,3.6397
+Minervarya agricola,1776.54,4389.1,2325.586,1.2521
+Polypedates pseudocruciger,1358.531,2368.72,1981.055,0.2738
+Polypedates pseudocruciger,731.517,2229.384,1894.922,0.2782
+Polypedates pseudocruciger,1358.531,2264.218,1981.055,0.2827
+Polypedates pseudocruciger,1219.194,2368.72,1981.055,0.1795
+Polypedates pseudocruciger,1358.531,2333.886,2067.188,0.2693
+Polypedates pseudocruciger,766.351,2264.218,1981.055,0.368
+Polypedates pseudocruciger,627.014,2438.389,1894.922,0.359
+Polypedates pseudocruciger,1358.531,2299.052,2067.188,0.2648
+Polypedates pseudocruciger,383.175,2264.218,1894.922,0.6283
+Polypedates pseudocruciger,1149.526,2368.72,1981.055,0.359
+Polypedates pseudocruciger,1184.36,2403.555,1808.789,0.3456
+Polypedates pseudocruciger,1393.365,2368.72,1808.789,0.3007
+Pseudophyllatus waynadensis,1532.701,4005.924,2928.516,0.2199
+Pseudophyllatus waynadensis,1637.204,3518.246,2670.117,0.1975
+Pseudophyllatus waynadensis,1985.545,4075.592,2928.516,0.3456
+Pseudophyllatus waynadensis,2124.882,3483.412,2842.383,0.1705
+Pseudophyllatus waynadensis,2299.052,3587.915,3014.648,0.1661
+Pseudophyllatus waynadensis,1323.697,4528.436,1808.789,0.8078
+Pseudophyllatus waynadensis,2264.218,3657.583,2928.516,0.1795
+Pseudophyllatus waynadensis,2055.213,3762.085,3014.648,0.2109
+Pseudophyllatus waynadensis,1881.043,3831.754,2928.516,0.2423
+Pseudophyllatus waynadensis,1776.54,3936.256,2928.516,0.2648
+Raorchestes glandulosus,1706.872,2508.057,1981.055,0.4174
+Raorchestes luteolus,1896.621,3202.088,2583.984,2.8392
+Raorchestes luteolus,1773.464,2758.722,2325.586,7.9582
+Raorchestes luteolus,1881.043,2891.232,2497.852,7.5783
+Raorchestes luteolus,2159.716,2856.398,2497.852,3.9024
+Raorchestes luteolus,1950.711,2908.649,2583.984,2.4444
+Raorchestes luteolus,1950.711,2891.232,2583.984,2.5149
+Raorchestes luteolus,1968.128,3030.569,2583.984,3.3406
+Raorchestes luteolus,1950.711,2908.649,2583.984,2.4444
+Raorchestes luteolus,1950.711,2891.232,2583.984,2.5149
+Raorchestes luteolus,1968.128,3030.569,2583.984,3.3406
+Raorchestes nerostagona,1305.467,2167.567,1981.055,0.2692
+Raorchestes nerostagona,1256.204,2266.093,1981.055,0.1809
+Raorchestes nerostagona,1256.204,2339.987,2067.188,0.2145
+Raorchestes nerostagona,1280.835,2389.25,1981.055,0.1809
+Raorchestes nerostagona,1206.941,2339.987,1981.055,0.2524
+Raorchestes nerostagona,1256.204,2266.093,1981.055,0.2313
+Raorchestes ponmudi,1619.787,2299.052,1981.055,0.4936
+Raorchestes ponmudi,1497.867,2333.886,1981.055,0.5523
+Raorchestes ponmudi,1619.787,2299.052,1981.055,0.4936
+Raorchestes ponmudi,1497.867,2333.886,1981.055,0.5523
+Raorchestes tuberohumorous,2908.649,4441.351,3875.977,0.4529
+Raorchestes tuberohumorous,2908.649,4441.351,3875.977,0.4529
+Raorchestes tuberohumorous,3413.744,4737.441,4306.641,0.368
+Raorchestes tuberohumorous,2960.9,4423.934,3789.844,0.0789
+Raorchestes tuberohumorous,2908.649,4284.597,3962.109,0.2161
+Raorchestes tuberohumorous,2926.066,4302.014,3962.109,0.2077
+Raorchestes tuberohumorous,2699.645,4336.848,3962.109,0.2285
+Raorchestes tuberohumorous,2873.815,4336.848,3875.977,0.2036
+Raorchestes tuberohumorous,2821.564,4406.517,3789.844,0.1953
+Raorchestes tuberohumorous,2926.066,4406.517,3962.109,0.3158
+Raorchestes tuberohumorous,2926.066,4389.1,3789.844,0.3199
+Raorchestes tuberohumorous,2978.318,4319.431,3789.844,0.3199
+Raorchestes tuberohumorous,2995.735,4336.848,3789.844,0.3116
+Raorchestes tuberohumorous,2908.649,4354.265,3789.844,0.3906
+Raorchestes tuberohumorous,3013.152,4371.682,4048.242,0.4529
+Raorchestes tuberohumorous,2926.066,4528.436,3962.109,0.4321
+Raorchestes tuberohumorous,2873.815,4423.934,4048.242,0.4238
+Raorchestes tuberohumorous,2873.815,4389.1,3962.109,0.428
+Raorchestes tuberohumorous,2804.147,4511.019,3962.109,0.4446
+Raorchestes tuberohumorous,2908.649,4580.687,4048.242,0.4321
+Raorchestes tuberohumorous,2908.649,4615.521,4048.242,0.6399
+Raorchestes tuberohumorous,2943.483,4632.938,3962.109,0.457
+Raorchestes tuberohumorous,2943.483,4859.36,3875.977,0.4903
+Raorchestes tuberohumorous,2786.73,4737.441,3962.109,0.5401
+Raorchestes tuberohumorous,2960.9,4423.934,3789.844,0.0789
+Raorchestes tuberohumorous,2908.649,4284.597,3962.109,0.2161
+Raorchestes tuberohumorous,2926.066,4302.014,3962.109,0.2077
+Raorchestes tuberohumorous,2699.645,4336.848,3962.109,0.2285
+Raorchestes tuberohumorous,2873.815,4336.848,3875.977,0.2036
+Raorchestes tuberohumorous,2821.564,4406.517,3789.844,0.1953
+Raorchestes tuberohumorous,2926.066,4406.517,3962.109,0.3158
+Raorchestes tuberohumorous,2926.066,4389.1,3789.844,0.3199
+Raorchestes tuberohumorous,2978.318,4319.431,3789.844,0.3199
+Raorchestes tuberohumorous,2995.735,4336.848,3789.844,0.3116
+Raorchestes tuberohumorous,2908.649,4354.265,3789.844,0.3906
+Raorchestes tuberohumorous,3013.152,4371.682,4048.242,0.4529
+Raorchestes tuberohumorous,2926.066,4528.436,3962.109,0.4321
+Raorchestes tuberohumorous,2873.815,4423.934,4048.242,0.4238
+Raorchestes tuberohumorous,2873.815,4389.1,3962.109,0.428
+Raorchestes tuberohumorous,2804.147,4511.019,3962.109,0.4446
+Raorchestes tuberohumorous,2908.649,4580.687,4048.242,0.4321
+Raorchestes tuberohumorous,2908.649,4615.521,4048.242,0.6399
+Raorchestes tuberohumorous,2943.483,4632.938,3962.109,0.457
+Raorchestes tuberohumorous,2943.483,4859.36,3875.977,0.4903
+Raorchestes tuberohumorous,2786.73,4737.441,3962.109,0.5401
+Raorchestes tuberohumorous,3344.076,4772.275,4306.641,0.4398
+Raorchestes tuberohumorous,3448.578,4598.104,4220.508,0.202
+Rhacophorus malabaricus,522.512,2473.223,1808.789,1.3194
+Rhacophorus malabaricus,452.844,2299.052,1291.992,1.6695
+Rhacophorus malabaricus,383.175,2682.227,1550.391,0.9021
+Rhacophorus malabaricus,627.014,4214.929,1808.789,1.4137
+Rhacophorus malabaricus,522.512,2926.066,2411.719,0.8662
+Number of Notes
+2
+2
+1
+15
+15
+1
+1
+6
+6
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+12
+1
+1
+1
+1
+1
+6
+16
+16
+3
+2
+2
+2
+1
+2
+2
+2
+2
+3
+2
+2
+2
+1
+1
+1
+1
+1
+8
+1
+1
+1
+1
+5
+8
+29
+20
+11
+5
+6
+9
+5
+6
+9
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+4
+4
+3
+1
+2
+2
+2
+2
+2
+3
+3
+3
+3
+4
+4
+4
+4
+4
+4
+4
+5
+4
+4
+4
+1
+2
+2
+2
+2
+2
+3
+3
+3
+3
+4
+4
+4
+4
+4
+4
+4
+5
+4
+4
+4
+3
+2
+5
+12
+4
+4
+4

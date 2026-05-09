@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Frog Bioacoustics Pipeline — Run Guide</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Sora:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:        #0a0f1a;
+    --bg2:       #0f1825;
+    --bg3:       #131e2e;
+    --card:      #111a28;
+    --border:    #1e3050;
+    --green:     #00e676;
+    --green2:    #69f0ae;
+    --teal:      #00bcd4;
+    --blue:      #2979ff;
+    --amber:     #ffab00;
+    --red:       #ff5252;
+    --text:      #e8f0fe;
+    --muted:     #6b8cb0;
+    --code-bg:   #060d18;
+    --step-w:    560px;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Sora', sans-serif;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── NOISE OVERLAY ── */
+  body::before {
+    content: '';
+    position: fixed; inset: 0; z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    justify-content: center; align-items: flex-start;
+    padding: 80px 8vw;
+    overflow: hidden;
+  }
+
+  .hero-grid {
+    position: absolute; inset: 0; z-index: 0;
+    background-image:
+      linear-gradient(rgba(0,230,118,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,230,118,.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent);
+  }
+
+  .hero-glow {
+    position: absolute;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(0,230,118,.12) 0%, transparent 70%);
+    top: -200px; right: -200px;
+    pointer-events: none;
+  }
+
+  .hero-glow2 {
+    position: absolute;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(41,121,255,.10) 0%, transparent 70%);
+    bottom: -100px; left: -100px;
+    pointer-events: none;
+  }
+
+  .badge {
+    position: relative; z-index: 1;
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(0,230,118,.1);
+    border: 1px solid rgba(0,230,118,.3);
+    border-radius: 100px;
+    padding: 6px 16px;
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    color: var(--green);
+    letter-spacing: .08em;
+    margin-bottom: 32px;
+    animation: fadeUp .6s ease both;
+  }
+
+  .badge::before {
+    content: '';
+    width: 7px; height: 7px; border-radius: 50%;
+    background: var(--green);
+    animation: pulse 1.8s ease infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50%       { opacity: .4; transform: scale(.7); }
+  }
+
+  .hero h1 {
+    position: relative; z-index: 1;
+    font-size: clamp(2.4rem, 5vw, 4.2rem);
+    font-weight: 800;
+    line-height: 1.1;
+    max-width: 700px;
+    animation: fadeUp .7s .1s ease both;
+  }
+
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--green) 0%, var(--teal) 50%, var(--blue) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-sub {
+    position: relative; z-index: 1;
+    margin-top: 20px;
+    font-size: 1.05rem;
+    color: var(--muted);
+    max-width: 540px;
+    font-weight: 300;
+    animation: fadeUp .8s .2s ease both;
+  }
+
+  .hero-meta {
+    position: relative; z-index: 1;
+    display: flex; gap: 32px; flex-wrap: wrap;
+    margin-top: 40px;
+    animation: fadeUp .9s .3s ease both;
+  }
+
+  .meta-item { display: flex; flex-direction: column; gap: 2px; }
+  .meta-label { font-size: .7rem; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+  .meta-val { font-family: 'Space Mono', monospace; font-size: .9rem; color: var(--green2); }
+
+  .scroll-hint {
+    position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+    z-index: 1;
+    display: flex; flex-direction: column; align-items: center; gap: 8px;
+    font-size: .7rem; color: var(--muted); letter-spacing: .1em;
+    animation: fadeUp 1s .8s ease both;
+  }
+
+  .scroll-hint .arrow {
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--green), transparent);
+    animation: scrollArrow 1.5s ease infinite;
+  }
+
+  @keyframes scrollArrow {
+    0%   { transform: scaleY(0); transform-origin: top; }
+    50%  { transform: scaleY(1); transform-origin: top; }
+    51%  { transform: scaleY(1); transform-origin: bottom; }
+    100% { transform: scaleY(0); transform-origin: bottom; }
+  }
+
+  /* ── NAV ── */
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10,15,26,.85);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; gap: 0;
+    padding: 0 8vw;
+    overflow-x: auto;
+  }
+
+  .nav a {
+    display: flex; align-items: center; gap: 7px;
+    padding: 16px 20px;
+    font-family: 'Space Mono', monospace;
+    font-size: .72rem;
+    color: var(--muted);
+    text-decoration: none;
+    white-space: nowrap;
+    border-bottom: 2px solid transparent;
+    transition: all .2s;
+  }
+
+  .nav a:hover { color: var(--green); border-color: var(--green); }
+  .nav a .n { color: var(--green); opacity: .6; }
+
+  /* ── MAIN LAYOUT ── */
+  main { padding: 0 8vw 120px; }
+
+  /* ── SECTION HEADER ── */
+  .sec-header {
+    display: flex; align-items: flex-end; gap: 24px;
+    margin: 80px 0 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .sec-num {
+    font-family: 'Space Mono', monospace;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: rgba(0,230,118,.15);
+    line-height: 1;
+    user-select: none;
+  }
+
+  .sec-info { flex: 1; }
+
+  .sec-tag {
+    font-family: 'Space Mono', monospace;
+    font-size: .68rem;
+    letter-spacing: .15em;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .sec-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--text);
+  }
+
+  /* ── PREREQ GRID ── */
+  .prereq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .prereq-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 22px;
+    display: flex; gap: 16px; align-items: flex-start;
+    transition: border-color .2s, transform .2s;
+    animation: fadeUp .5s ease both;
+  }
+
+  .prereq-card:hover { border-color: var(--green); transform: translateY(-2px); }
+
+  .prereq-icon {
+    width: 40px; height: 40px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem; flex-shrink: 0;
+  }
+
+  .prereq-card h4 { font-size: .9rem; font-weight: 600; margin-bottom: 4px; }
+  .prereq-card p  { font-size: .78rem; color: var(--muted); line-height: 1.5; }
+
+  .tag-required {
+    display: inline-block;
+    font-family: 'Space Mono', monospace;
+    font-size: .6rem; letter-spacing: .08em;
+    padding: 2px 8px; border-radius: 100px;
+    margin-top: 8px;
+  }
+
+  .tag-r { background: rgba(255,82,82,.15); color: var(--red); border: 1px solid rgba(255,82,82,.3); }
+  .tag-o { background: rgba(255,171,0,.15); color: var(--amber); border: 1px solid rgba(255,171,0,.3); }
+  .tag-g { background: rgba(0,230,118,.15); color: var(--green); border: 1px solid rgba(0,230,118,.3); }
+
+  /* ── STEPS ── */
+  .steps { display: flex; flex-direction: column; gap: 0; }
+
+  .step {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 0 28px;
+    position: relative;
+  }
+
+  .step-left {
+    display: flex; flex-direction: column; align-items: center;
+    padding-top: 6px;
+  }
+
+  .step-dot {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Space Mono', monospace;
+    font-size: .85rem; font-weight: 700;
+    flex-shrink: 0;
+    position: relative; z-index: 1;
+    transition: all .3s;
+  }
+
+  .step-line {
+    flex: 1;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--border), transparent);
+    margin: 8px 0;
+  }
+
+  .step:last-child .step-line { display: none; }
+
+  .step-body {
+    padding-bottom: 48px;
+  }
+
+  .step-label {
+    font-family: 'Space Mono', monospace;
+    font-size: .65rem; letter-spacing: .12em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+
+  .step-title {
+    font-size: 1.2rem; font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .step-desc {
+    font-size: .88rem; color: var(--muted);
+    margin-bottom: 16px;
+    line-height: 1.7;
+  }
+
+  /* step variants */
+  .step-a .step-dot { background: rgba(0,230,118,.15); border: 2px solid var(--green); color: var(--green); }
+  .step-a .step-label { color: var(--green); }
+  .step-b .step-dot { background: rgba(0,188,212,.15); border: 2px solid var(--teal); color: var(--teal); }
+  .step-b .step-label { color: var(--teal); }
+  .step-c .step-dot { background: rgba(41,121,255,.15); border: 2px solid var(--blue); color: var(--blue); }
+  .step-c .step-label { color: var(--blue); }
+  .step-d .step-dot { background: rgba(255,171,0,.15); border: 2px solid var(--amber); color: var(--amber); }
+  .step-d .step-label { color: var(--amber); }
+  .step-e .step-dot { background: rgba(255,82,82,.15); border: 2px solid var(--red); color: var(--red); }
+  .step-e .step-label { color: var(--red); }
+
+  /* ── CODE BLOCKS ── */
+  .code-wrap {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    margin: 12px 0;
+    font-family: 'Space Mono', monospace;
+  }
+
+  .code-header {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 10px 16px;
+    background: rgba(255,255,255,.03);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .code-title { font-size: .65rem; letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+
+  .copy-btn {
+    font-family: 'Space Mono', monospace;
+    font-size: .62rem; letter-spacing: .05em;
+    background: rgba(0,230,118,.1);
+    border: 1px solid rgba(0,230,118,.3);
+    color: var(--green);
+    padding: 4px 12px; border-radius: 6px;
+    cursor: pointer; transition: all .2s;
+  }
+
+  .copy-btn:hover { background: rgba(0,230,118,.2); }
+  .copy-btn.copied { color: var(--green2); border-color: var(--green2); }
+
+  .code-body {
+    padding: 18px 20px;
+    overflow-x: auto;
+    font-size: .8rem;
+    line-height: 1.9;
+  }
+
+  .code-body .comment { color: #3d6b4f; }
+  .code-body .kw      { color: #82aaff; }
+  .code-body .str     { color: #c3e88d; }
+  .code-body .fn      { color: #82aaff; }
+  .code-body .num     { color: #f78c6c; }
+  .code-body .path    { color: var(--amber); }
+  .code-body .op      { color: var(--green); }
+
+  /* ── INLINE CODE ── */
+  code {
+    font-family: 'Space Mono', monospace;
+    font-size: .78em;
+    background: rgba(0,230,118,.08);
+    border: 1px solid rgba(0,230,118,.2);
+    border-radius: 5px;
+    padding: 1px 7px;
+    color: var(--green2);
+  }
+
+  /* ── ALERT BOXES ── */
+  .alert {
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 14px 0;
+    display: flex; gap: 14px; align-items: flex-start;
+    font-size: .85rem;
+    line-height: 1.6;
+  }
+
+  .alert-icon { font-size: 1.1rem; flex-shrink: 0; margin-top: 1px; }
+  .alert-body strong { display: block; margin-bottom: 4px; font-size: .82rem; }
+
+  .alert-warn {
+    background: rgba(255,171,0,.08);
+    border: 1px solid rgba(255,171,0,.25);
+    color: #f0c96b;
+  }
+
+  .alert-tip {
+    background: rgba(0,230,118,.07);
+    border: 1px solid rgba(0,230,118,.2);
+    color: #7ee8a4;
+  }
+
+  .alert-err {
+    background: rgba(255,82,82,.08);
+    border: 1px solid rgba(255,82,82,.25);
+    color: #f08080;
+  }
+
+  /* ── FILE TREE ── */
+  .tree {
+    background: var(--code-bg);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 24px;
+    font-family: 'Space Mono', monospace;
+    font-size: .78rem;
+    line-height: 2;
+  }
+
+  .tree .dir  { color: var(--teal); }
+  .tree .file { color: var(--text); }
+  .tree .note { color: var(--muted); font-size: .7rem; }
+  .tree .new  { color: var(--green); }
+
+  /* ── TROUBLESHOOT TABLE ── */
+  .trouble-table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: .83rem; }
+
+  .trouble-table th {
+    background: var(--bg3);
+    border: 1px solid var(--border);
+    padding: 12px 16px;
+    text-align: left;
+    font-family: 'Space Mono', monospace;
+    font-size: .65rem; letter-spacing: .1em;
+    color: var(--muted); text-transform: uppercase;
+  }
+
+  .trouble-table td {
+    border: 1px solid var(--border);
+    padding: 12px 16px;
+    vertical-align: top;
+    line-height: 1.6;
+  }
+
+  .trouble-table tr:nth-child(even) td { background: rgba(255,255,255,.02); }
+  .trouble-table .err-col { color: var(--red); font-family: 'Space Mono', monospace; font-size: .75rem; }
+  .trouble-table .fix-col { color: var(--green2); }
+
+  /* ── PIPELINE DIAGRAM ── */
+  .pipeline {
+    display: flex;
+    align-items: stretch;
+    gap: 0;
+    margin: 28px 0;
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .pipe-block {
+    display: flex; flex-direction: column;
+    min-width: 130px;
+    flex: 1;
+  }
+
+  .pipe-node {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 12px;
+    text-align: center;
+    flex: 1;
+    display: flex; flex-direction: column; align-items: center; gap: 6px;
+    transition: border-color .2s;
+  }
+
+  .pipe-node:hover { border-color: var(--green); }
+
+  .pipe-node .icon { font-size: 1.4rem; }
+  .pipe-node .label { font-size: .72rem; font-weight: 600; line-height: 1.3; }
+  .pipe-node .sub   { font-size: .62rem; color: var(--muted); font-family: 'Space Mono', monospace; }
+
+  .pipe-arrow {
+    display: flex; align-items: center; justify-content: center;
+    width: 28px; flex-shrink: 0;
+    color: var(--green); font-size: .9rem;
+    align-self: center;
+    margin-top: -12px;
+  }
+
+  .pipe-step-num {
+    text-align: center;
+    font-family: 'Space Mono', monospace;
+    font-size: .6rem; color: var(--muted);
+    margin-top: 6px;
+    letter-spacing: .05em;
+  }
+
+  /* ── CHECKLIST ── */
+  .checklist { list-style: none; display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+
+  .checklist li {
+    display: flex; align-items: flex-start; gap: 12px;
+    font-size: .87rem;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: border-color .2s;
+  }
+
+  .checklist li:hover { border-color: rgba(0,230,118,.3); }
+
+  .check-box {
+    width: 20px; height: 20px; border-radius: 5px;
+    border: 2px solid var(--green);
+    flex-shrink: 0; margin-top: 1px;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer; transition: all .2s;
+  }
+
+  .check-box.done { background: var(--green); }
+  .check-box.done::after { content: '✓'; color: var(--bg); font-size: .7rem; font-weight: 700; }
+
+  .checklist li.done-item { opacity: .5; text-decoration: line-through; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 60px 8vw;
+    border-top: 1px solid var(--border);
+    font-size: .78rem; color: var(--muted);
+    font-family: 'Space Mono', monospace;
+  }
+
+  footer span { color: var(--green); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  .fade-in {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .5s ease, transform .5s ease;
+  }
+  .fade-in.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── SCROLLBAR ── */
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { background: var(--bg); }
+  ::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+
+  <div class="badge">🐸 &nbsp; TECHNICAL RUN GUIDE &nbsp; v1.0</div>
+
+  <h1>
+    How to Run the<br>
+    <span>Frog Bioacoustics</span><br>
+    Classification Pipeline
+  </h1>
+
+  <p class="hero-sub">
+    A complete step-by-step walkthrough — from installing dependencies to reading your first classified spectrogram output.
+  </p>
+
+  <div class="hero-meta">
+    <div class="meta-item">
+      <span class="meta-label">Platform</span>
+      <span class="meta-val">Google Colab</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Language</span>
+      <span class="meta-val">Python 3.x</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">Est. Runtime</span>
+      <span class="meta-val">3–8 sec / file</span>
+    </div>
+    <div class="meta-item">
+      <span class="meta-label">By</span>
+      <span class="meta-val">Mohith Akshay · 235819090</span>
+    </div>
+  </div>
+
+  <div class="scroll-hint">
+    <span>SCROLL</span>
+    <div class="arrow"></div>
+  </div>
+</section>
+
+<!-- NAV -->
+<nav class="nav">
+  <a href="#prereqs"><span class="n">01&nbsp;</span> Prerequisites</a>
+  <a href="#setup"><span class="n">02&nbsp;</span> Drive Setup</a>
+  <a href="#install"><span class="n">03&nbsp;</span> Installation</a>
+  <a href="#configure"><span class="n">04&nbsp;</span> Configure</a>
+  <a href="#run"><span class="n">05&nbsp;</span> Run Pipeline</a>
+  <a href="#output"><span class="n">06&nbsp;</span> Reading Output</a>
+  <a href="#troubleshoot"><span class="n">07&nbsp;</span> Troubleshooting</a>
+  <a href="#checklist"><span class="n">08&nbsp;</span> Checklist</a>
+</nav>
+
+<main>
+
+<!-- ── 00 PIPELINE OVERVIEW ── -->
+<div class="sec-header fade-in">
+  <div class="sec-num">00</div>
+  <div class="sec-info">
+    <div class="sec-tag">Overview</div>
+    <div class="sec-title">Pipeline at a Glance</div>
+  </div>
+</div>
+
+<div class="pipeline fade-in">
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">🎙️</div><div class="label">MP3 Input</div><div class="sub">Coorg field recordings</div></div>
+    <div class="pipe-step-num">INPUT</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">📥</div><div class="label">Load Audio</div><div class="sub">librosa.load(sr=None)</div></div>
+    <div class="pipe-step-num">STEP A</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">🔇</div><div class="label">Denoise</div><div class="sub">Spectral subtraction</div></div>
+    <div class="pipe-step-num">STEP B</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">🎛️</div><div class="label">Bandpass Filter</div><div class="sub">500–4000 Hz</div></div>
+    <div class="pipe-step-num">STEP C</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">📊</div><div class="label">Peak Freq</div><div class="sub">STFT → argmax</div></div>
+    <div class="pipe-step-num">STEP D</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">🔍</div><div class="label">Classify</div><div class="sub">Excel range match</div></div>
+    <div class="pipe-step-num">STEP E</div>
+  </div>
+  <div class="pipe-arrow">→</div>
+  <div class="pipe-block">
+    <div class="pipe-node"><div class="icon">💾</div><div class="label">WAV + Spectrogram</div><div class="sub">Sorted by species</div></div>
+    <div class="pipe-step-num">STEP F</div>
+  </div>
+</div>
+
+<!-- ── 01 PREREQUISITES ── -->
+<div id="prereqs" class="sec-header fade-in">
+  <div class="sec-num">01</div>
+  <div class="sec-info">
+    <div class="sec-tag">Before You Start</div>
+    <div class="sec-title">Prerequisites</div>
+  </div>
+</div>
+
+<div class="prereq-grid fade-in">
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(0,230,118,.1)">🔑</div>
+    <div>
+      <h4>Google Account</h4>
+      <p>Needed to access Google Colab and Google Drive for dataset storage.</p>
+      <span class="tag-required tag-r">REQUIRED</span>
+    </div>
+  </div>
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(0,188,212,.1)">🗂️</div>
+    <div>
+      <h4>MP3 Field Recordings</h4>
+      <p>Frog call recordings from the Coorg dataset, stored in your Google Drive.</p>
+      <span class="tag-required tag-r">REQUIRED</span>
+    </div>
+  </div>
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(41,121,255,.1)">📋</div>
+    <div>
+      <h4>Reference Excel File</h4>
+      <p><code>Frog calls_Reference parameters.xlsx</code> — contains species frequency ranges.</p>
+      <span class="tag-required tag-r">REQUIRED</span>
+    </div>
+  </div>
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(255,171,0,.1)">🌐</div>
+    <div>
+      <h4>Internet Connection</h4>
+      <p>Colab runs in the cloud — a stable connection is needed throughout the session.</p>
+      <span class="tag-required tag-o">RECOMMENDED</span>
+    </div>
+  </div>
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(0,230,118,.1)">⚡</div>
+    <div>
+      <h4>Colab GPU Runtime</h4>
+      <p>Optional but speeds up STFT computation significantly for large datasets.</p>
+      <span class="tag-required tag-g">OPTIONAL</span>
+    </div>
+  </div>
+  <div class="prereq-card">
+    <div class="prereq-icon" style="background:rgba(255,82,82,.1)">🐍</div>
+    <div>
+      <h4>No Local Python Needed</h4>
+      <p>Everything runs on Colab. No local installation required on your machine.</p>
+      <span class="tag-required tag-g">INFO</span>
+    </div>
+  </div>
+</div>
+
+<!-- ── 02 DRIVE SETUP ── -->
+<div id="setup" class="sec-header fade-in">
+  <div class="sec-num">02</div>
+  <div class="sec-info">
+    <div class="sec-tag">One-Time Setup</div>
+    <div class="sec-title">Google Drive Folder Structure</div>
+  </div>
+</div>
+
+<div class="fade-in">
+  <p style="color:var(--muted); font-size:.9rem; margin-bottom:20px;">
+    Before running the notebook, set up this exact folder structure in your Google Drive.
+    The pipeline paths are hardcoded to these locations.
+  </p>
+
+  <div class="tree">
+    <div><span class="dir">📁 MyDrive/</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="dir">📁 FrogCallClassification/</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="dir">📁 Coorg/</span> &nbsp;<span class="note">← put all .mp3 files here</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="file">C2R3W2P2R.mp3</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="file">C2R3W2P2L.mp3</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="file">... (all field recordings)</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="file">Frog calls_Reference parameters.xlsx</span> &nbsp;<span class="note">← reference DB</span></div>
+    <div>&nbsp;&nbsp;</div>
+    <div><span class="dir">📁 drive/</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="dir">📁 MyDrive/</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">📁 Processed_Audio/</span> &nbsp;<span class="note">← auto-created by pipeline</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">📁 Indosylvirana indica/</span> &nbsp;<span class="note">← auto-created per species</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">C2R3W2P2R.wav</span></div>
+    <div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">📁 [Other Species]/</span></div>
+  </div>
+
+  <div class="alert alert-warn" style="margin-top:16px;">
+    <span class="alert-icon">⚠️</span>
+    <div class="alert-body">
+      <strong>Path Sensitivity</strong>
+      The file paths in the script are case-sensitive. Make sure the folder is named exactly <code>FrogCallClassification</code> and the Excel file name matches exactly including spaces.
+    </div>
+  </div>
+</div>
+
+<!-- ── 03 INSTALLATION ── -->
+<div id="install" class="sec-header fade-in">
+  <div class="sec-num">03</div>
+  <div class="sec-info">
+    <div class="sec-tag">Cell 1 of 3</div>
+    <div class="sec-title">Open Colab & Install Dependencies</div>
+  </div>
+</div>
+
+<div class="steps fade-in">
+  <div class="step step-a">
+    <div class="step-left">
+      <div class="step-dot">1</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Open Colab</div>
+      <div class="step-title">Go to colab.research.google.com</div>
+      <p class="step-desc">Navigate to <strong>colab.research.google.com</strong> and sign in with your Google account. Open the project notebook: <code>Chand 26-07-2014.ipynb</code> from your Drive, or create a new notebook and paste the code.</p>
+    </div>
+  </div>
+
+  <div class="step step-a">
+    <div class="step-left">
+      <div class="step-dot">2</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Set Runtime</div>
+      <div class="step-title">Enable GPU (Optional but Recommended)</div>
+      <p class="step-desc">Go to <strong>Runtime → Change runtime type → T4 GPU</strong>. This significantly speeds up STFT computation for large audio files. For small datasets, CPU is fine.</p>
+      <div class="alert alert-tip">
+        <span class="alert-icon">💡</span>
+        <div class="alert-body">GPU is free on Colab. You get around 12 hours of GPU time per session before being disconnected.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step step-a">
+    <div class="step-left">
+      <div class="step-dot">3</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Install Libraries</div>
+      <div class="step-title">Run the Installation Cell</div>
+      <p class="step-desc">In the first code cell, paste and run the following. Colab already has most libraries — this just ensures the right versions are present.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <span class="code-title">CELL 1 — Install Dependencies</span>
+          <button class="copy-btn" onclick="copyCode(this, 'install-code')">COPY</button>
+        </div>
+        <div class="code-body" id="install-code"><span class="comment"># Run this cell first — installs all required libraries</span>
+!pip install librosa soundfile openpyxl --quiet
+
+<span class="comment"># Verify installation</span>
+<span class="kw">import</span> librosa, soundfile, scipy, numpy, pandas, matplotlib
+<span class="fn">print</span>(<span class="str">"✅ All libraries loaded successfully"</span>)
+<span class="fn">print</span>(<span class="str">f"   librosa: {librosa.__version__}"</span>)
+<span class="fn">print</span>(<span class="str">f"   numpy:   {numpy.__version__}"</span>)</div>
+      </div>
+
+      <div class="alert alert-tip">
+        <span class="alert-icon">💡</span>
+        <div class="alert-body">You will see a green ✅ message when all imports succeed. If you see a <code>ModuleNotFoundError</code>, re-run the pip install line with the specific missing package name.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 04 CONFIGURE ── -->
+<div id="configure" class="sec-header fade-in">
+  <div class="sec-num">04</div>
+  <div class="sec-info">
+    <div class="sec-tag">Cell 2 of 3</div>
+    <div class="sec-title">Mount Drive & Configure Paths</div>
+  </div>
+</div>
+
+<div class="steps fade-in">
+  <div class="step step-b">
+    <div class="step-left">
+      <div class="step-dot">1</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Mount Google Drive</div>
+      <div class="step-title">Connect Colab to Your Drive</div>
+      <p class="step-desc">Paste and run this in a new cell. A popup will ask you to authorize — click <strong>Connect to Google Drive</strong> and select your Google account.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <span class="code-title">CELL 2A — Mount Drive</span>
+          <button class="copy-btn" onclick="copyCode(this, 'mount-code')">COPY</button>
+        </div>
+        <div class="code-body" id="mount-code"><span class="kw">from</span> google.colab <span class="kw">import</span> drive
+drive.mount(<span class="str">'/content/mydrive'</span>)
+<span class="fn">print</span>(<span class="str">"✅ Drive mounted at /content/mydrive"</span>)</div>
+      </div>
+
+      <div class="alert alert-warn">
+        <span class="alert-icon">⚠️</span>
+        <div class="alert-body">
+          <strong>Authorization Required</strong>
+          A browser popup will appear. You must click "Allow" for Drive to mount. If the popup is blocked, check your browser's popup settings.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step step-b">
+    <div class="step-left">
+      <div class="step-dot">2</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Verify Drive Mount</div>
+      <div class="step-title">Check Your Files Are Accessible</div>
+      <p class="step-desc">Run this quick check to confirm Colab can see your MP3 files and the Excel reference database before running the full pipeline.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <span class="code-title">CELL 2B — Verify File Access</span>
+          <button class="copy-btn" onclick="copyCode(this, 'verify-code')">COPY</button>
+        </div>
+        <div class="code-body" id="verify-code"><span class="kw">import</span> os
+
+input_folder = <span class="path">'/content/mydrive/MyDrive/FrogCallClassification/Coorg'</span>
+excel_path   = <span class="path">'/content/mydrive/MyDrive/FrogCallClassification/Frog calls_Reference parameters.xlsx'</span>
+
+mp3_files = [f <span class="kw">for</span> f <span class="kw">in</span> os.listdir(input_folder) <span class="kw">if</span> f.endswith(<span class="str">'.mp3'</span>)]
+<span class="fn">print</span>(<span class="str">f"✅ Found {len(mp3_files)} MP3 files in Coorg folder"</span>)
+<span class="fn">print</span>(<span class="str">f"✅ Excel file exists: {os.path.exists(excel_path)}"</span>)
+<span class="fn">print</span>(<span class="str">"\nFiles found:"</span>)
+<span class="kw">for</span> f <span class="kw">in</span> mp3_files[:5]:
+    <span class="fn">print</span>(<span class="str">f"   → {f}"</span>)</div>
+      </div>
+
+      <p class="step-desc" style="margin-top:12px;">You should see a count of MP3 files and <code>True</code> for the Excel path. If you see <code>0 files</code> or <code>False</code>, double-check your Drive folder names match exactly.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ── 05 RUN ── -->
+<div id="run" class="sec-header fade-in">
+  <div class="sec-num">05</div>
+  <div class="sec-info">
+    <div class="sec-tag">Cell 3 of 3</div>
+    <div class="sec-title">Run the Full Pipeline</div>
+  </div>
+</div>
+
+<div class="steps fade-in">
+  <div class="step step-c">
+    <div class="step-left">
+      <div class="step-dot">1</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Paste & Run Main Script</div>
+      <div class="step-title">The Complete Pipeline Code</div>
+      <p class="step-desc">Create a new cell, paste the full script below, and press <strong>Shift + Enter</strong> to run. The pipeline will process every MP3 in the Coorg folder automatically.</p>
+
+      <div class="code-wrap">
+        <div class="code-header">
+          <span class="code-title">CELL 3 — Full Pipeline (copy entire block)</span>
+          <button class="copy-btn" onclick="copyCode(this, 'main-code')">COPY</button>
+        </div>
+        <div class="code-body" id="main-code"><span class="kw">import</span> os, pandas <span class="kw">as</span> pd, librosa, numpy <span class="kw">as</span> np
+<span class="kw">import</span> scipy.signal, soundfile <span class="kw">as</span> sf
+<span class="kw">import</span> matplotlib.pyplot <span class="kw">as</span> plt, librosa.display
+
+<span class="comment"># ── Paths ─────────────────────────────────────────────</span>
+input_folder_path = <span class="path">'/content/mydrive/MyDrive/FrogCallClassification/Coorg'</span>
+excel_file_path   = <span class="path">'/content/mydrive/MyDrive/FrogCallClassification/Frog calls_Reference parameters.xlsx'</span>
+output_base_path  = <span class="path">'/content/drive/MyDrive/Processed_Audio/'</span>
+os.makedirs(output_base_path, exist_ok=<span class="kw">True</span>)
+
+<span class="comment"># ── Parameters ────────────────────────────────────────</span>
+noise_start_time = <span class="num">0</span>     <span class="comment"># seconds</span>
+noise_end_time   = <span class="num">1</span>     <span class="comment"># seconds</span>
+low_freq         = <span class="num">500</span>   <span class="comment"># Hz — bandpass lower cutoff</span>
+high_freq        = <span class="num">4000</span>  <span class="comment"># Hz — bandpass upper cutoff</span>
+
+<span class="comment"># ── Step B: Noise Reduction ───────────────────────────</span>
+<span class="kw">def</span> <span class="fn">noise_reduction</span>(audio, sr, t0, t1):
+    noise   = audio[int(t0*sr):int(t1*sr)]
+    profile = np.mean(librosa.stft(noise), axis=<span class="num">1</span>)
+    denoised = librosa.istft(librosa.stft(audio) - profile[:, np.newaxis])
+    <span class="kw">return</span> denoised
+
+<span class="comment"># ── Step C: Bandpass Filter ───────────────────────────</span>
+<span class="kw">def</span> <span class="fn">bandpass_filter</span>(audio, sr, lo, hi):
+    nyq  = <span class="num">0.5</span> * sr
+    b, a = scipy.signal.butter(<span class="num">1</span>, [lo/nyq, hi/nyq], btype=<span class="str">'band'</span>)
+    <span class="kw">return</span> scipy.signal.lfilter(b, a, audio)
+
+<span class="comment"># ── Step D: Feature Extraction ────────────────────────</span>
+<span class="kw">def</span> <span class="fn">process_audio</span>(path, t0, t1, lo, hi):
+    audio, sr      = librosa.load(path, sr=<span class="kw">None</span>)
+    audio_denoised = noise_reduction(audio, sr, t0, t1)
+    audio_filtered = bandpass_filter(audio_denoised, sr, lo, hi)
+    stft           = np.abs(librosa.stft(audio_filtered))
+    peak_freq      = np.mean(librosa.fft_frequencies(sr=sr)[np.argmax(np.max(stft, axis=<span class="num">1</span>))])
+    <span class="kw">return</span> audio_filtered, sr, peak_freq
+
+<span class="comment"># ── Step F: Spectrogram ───────────────────────────────</span>
+<span class="kw">def</span> <span class="fn">plot_spectrogram</span>(audio, sr, title):
+    plt.figure(figsize=(<span class="num">10</span>, <span class="num">4</span>))
+    D = librosa.amplitude_to_db(np.abs(librosa.stft(audio)), ref=np.max)
+    librosa.display.specshow(D, sr=sr, x_axis=<span class="str">'time'</span>, y_axis=<span class="str">'log'</span>)
+    plt.colorbar(format=<span class="str">'%+2.0f dB'</span>); plt.title(title)
+    plt.tight_layout(); plt.show()
+
+<span class="comment"># ── Step A: Load Reference DB ─────────────────────────</span>
+df = pd.read_excel(excel_file_path)
+<span class="fn">print</span>(<span class="str">"Excel columns:"</span>, df.columns.tolist())
+
+<span class="comment"># ── Step E: Classification Loop ───────────────────────</span>
+processed_files = []
+<span class="kw">for</span> file_name <span class="kw">in</span> os.listdir(input_folder_path):
+    <span class="kw">if not</span> file_name.endswith(<span class="str">'.mp3'</span>): <span class="kw">continue</span>
+    <span class="fn">print</span>(<span class="str">f"\n🎵 Processing: {file_name}"</span>)
+    audio, sr, peak_freq = process_audio(
+        os.path.join(input_folder_path, file_name),
+        noise_start_time, noise_end_time, low_freq, high_freq)
+    <span class="kw">try</span>:
+        row = df.loc[(df[<span class="str">'Low Freq (Hz)'</span>] &lt;= peak_freq) &amp; (df[<span class="str">'High Freq (Hz)'</span>] &gt;= peak_freq)]
+        <span class="kw">if not</span> row.empty:
+            species = row[<span class="str">'Speceis'</span>].values[<span class="num">0</span>]
+            freq_range = (row[<span class="str">'Low Freq (Hz)'</span>].values[<span class="num">0</span>], row[<span class="str">'High Freq (Hz)'</span>].values[<span class="num">0</span>])
+            <span class="fn">print</span>(<span class="str">f"   ✅ Species: {species}"</span>)
+            <span class="fn">print</span>(<span class="str">f"   📊 Peak Freq: {peak_freq:.2f} Hz | Range: {freq_range}"</span>)
+            out_dir = os.path.join(output_base_path, species)
+            os.makedirs(out_dir, exist_ok=<span class="kw">True</span>)
+            out_path = os.path.join(out_dir, file_name.replace(<span class="str">'.mp3'</span>, <span class="str">'.wav'</span>))
+            sf.write(out_path, audio, sr)
+            plot_spectrogram(audio, sr, <span class="str">f'{species} — {file_name}'</span>)
+            processed_files.append({<span class="str">'file'</span>: file_name, <span class="str">'species'</span>: species, <span class="str">'peak'</span>: peak_freq})
+        <span class="kw">else</span>:
+            <span class="fn">print</span>(<span class="str">f"   ⚠️  No match for peak freq {peak_freq:.2f} Hz — flagged Unclassified"</span>)
+    <span class="kw">except</span> KeyError <span class="kw">as</span> e:
+        <span class="fn">print</span>(<span class="str">f"   ❌ KeyError: {e} — check Excel column names"</span>)
+
+<span class="fn">print</span>(<span class="str">f"\n{'='*50}"</span>)
+<span class="fn">print</span>(<span class="str">f"✅ Done. {len(processed_files)} files classified."</span>)
+<span class="kw">for</span> f <span class="kw">in</span> processed_files:
+    <span class="fn">print</span>(<span class="str">f"   {f['file']} → {f['species']} ({f['peak']:.1f} Hz)"</span>)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step step-c">
+    <div class="step-left">
+      <div class="step-dot">2</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">What to Expect While Running</div>
+      <div class="step-title">Normal Console Output</div>
+      <p class="step-desc">As the pipeline processes each file, you will see output like this for each recording. This is completely normal.</p>
+
+      <div class="code-wrap">
+        <div class="code-header"><span class="code-title">Expected Console Output</span></div>
+        <div class="code-body" style="color:#88cc88;">Excel columns: ['Speceis', 'Low Freq (Hz)', 'High Freq (Hz)', 'Peak Freq (Hz)', 'Call duration (s)', 'Number of Notes']
+
+🎵 Processing: C2R3W2P2R.mp3
+   ✅ Species: Indosylvirana indica
+   📊 Peak Freq: 3940.58 Hz | Range: (592.18, 4458.77)
+   [spectrogram plot appears here]
+
+🎵 Processing: C2R3W2P2L.mp3
+   ✅ Species: Indosylvirana indica
+   📊 Peak Freq: 2691.65 Hz | Range: (592.18, 4458.77)
+   [spectrogram plot appears here]
+
+==================================================
+✅ Done. 2 files classified.
+   C2R3W2P2R.mp3 → Indosylvirana indica (3940.6 Hz)
+   C2R3W2P2L.mp3 → Indosylvirana indica (2691.7 Hz)</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 06 OUTPUT ── -->
+<div id="output" class="sec-header fade-in">
+  <div class="sec-num">06</div>
+  <div class="sec-info">
+    <div class="sec-tag">After Running</div>
+    <div class="sec-title">Reading the Output</div>
+  </div>
+</div>
+
+<div class="steps fade-in">
+  <div class="step step-d">
+    <div class="step-left">
+      <div class="step-dot">📁</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Output 1</div>
+      <div class="step-title">Classified WAV Files in Google Drive</div>
+      <p class="step-desc">
+        Navigate to <strong>drive.google.com → MyDrive → Processed_Audio</strong>. You will find one subfolder per identified species. Each folder contains the processed, lossless WAV versions of the classified recordings. These are your labeled dataset — ready for CNN training.
+      </p>
+
+      <div class="tree">
+        <div><span class="dir">📁 Processed_Audio/</span> <span class="note">← your output root</span></div>
+        <div>&nbsp;&nbsp;<span class="dir">📁 Indosylvirana indica/</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">✅ C2R3W2P2R.wav</span> <span class="note">← denoised, filtered, lossless</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">✅ C2R3W2P2L.wav</span></div>
+        <div>&nbsp;&nbsp;<span class="dir">📁 [Next Species]/</span></div>
+        <div>&nbsp;&nbsp;&nbsp;&nbsp;<span class="new">✅ ...</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step step-d">
+    <div class="step-left">
+      <div class="step-dot">📊</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Output 2</div>
+      <div class="step-title">How to Read the Spectrogram</div>
+      <p class="step-desc">For each classified file, a log-frequency spectrogram is displayed inline in the Colab notebook. Here is how to interpret it:</p>
+
+      <div class="prereq-grid" style="grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));">
+        <div class="prereq-card">
+          <div class="prereq-icon" style="background:rgba(0,230,118,.1)">↔️</div>
+          <div><h4>X-axis — Time</h4><p>Horizontal axis shows time in seconds from start to end of the recording.</p></div>
+        </div>
+        <div class="prereq-card">
+          <div class="prereq-icon" style="background:rgba(0,188,212,.1)">↕️</div>
+          <div><h4>Y-axis — Frequency</h4><p>Logarithmic scale in Hz. Frog calls appear as bright bands between 500–4000 Hz.</p></div>
+        </div>
+        <div class="prereq-card">
+          <div class="prereq-icon" style="background:rgba(255,171,0,.1)">🎨</div>
+          <div><h4>Colour — Intensity</h4><p>Bright yellow/orange = high energy. Dark purple = silence or noise floor.</p></div>
+        </div>
+        <div class="prereq-card">
+          <div class="prereq-icon" style="background:rgba(41,121,255,.1)">🔔</div>
+          <div><h4>Call Patterns</h4><p>Vertical bright streaks = individual call notes. Repeated patterns = call rhythms.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="step step-d">
+    <div class="step-left">
+      <div class="step-dot">✅</div>
+      <div class="step-line"></div>
+    </div>
+    <div class="step-body">
+      <div class="step-label">Output 3</div>
+      <div class="step-title">Checking the Summary Table</div>
+      <p class="step-desc">At the end of the run, the console prints a summary table showing every file processed, its classified species, and the extracted peak frequency. Cross-reference this against the Excel reference to manually verify the classifications.</p>
+
+      <div class="alert alert-tip">
+        <span class="alert-icon">💡</span>
+        <div class="alert-body">
+          <strong>Tip — Save the Summary</strong>
+          Add <code>pd.DataFrame(processed_files).to_csv('/content/drive/MyDrive/Processed_Audio/summary.csv', index=False)</code> at the end of Cell 3 to export a permanent CSV of your results.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ── 07 TROUBLESHOOTING ── -->
+<div id="troubleshoot" class="sec-header fade-in">
+  <div class="sec-num">07</div>
+  <div class="sec-info">
+    <div class="sec-tag">Common Issues</div>
+    <div class="sec-title">Troubleshooting Guide</div>
+  </div>
+</div>
+
+<div class="fade-in">
+  <table class="trouble-table">
+    <thead>
+      <tr>
+        <th style="width:28%">Error / Symptom</th>
+        <th style="width:38%">Likely Cause</th>
+        <th>Fix</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="err-col">KeyError: 'Speceis'</td>
+        <td>Column name in your Excel doesn't match. Print <code>df.columns.tolist()</code> to see actual names.</td>
+        <td class="fix-col">Update the column name in the script to match exactly what's printed. Note the typo "Speceis" is in the original file.</td>
+      </tr>
+      <tr>
+        <td class="err-col">FileNotFoundError on input_folder_path</td>
+        <td>Drive not mounted, or folder name is wrong (case-sensitive).</td>
+        <td class="fix-col">Re-run the drive.mount() cell. Verify the folder is named exactly <code>FrogCallClassification/Coorg</code>.</td>
+      </tr>
+      <tr>
+        <td class="err-col">0 files classified / No matches found</td>
+        <td>Peak frequency doesn't fall within any species range in the Excel DB.</td>
+        <td class="fix-col">Print the extracted peak_freq values and cross-check against the Excel reference ranges. The audio may be too noisy or a different species.</td>
+      </tr>
+      <tr>
+        <td class="err-col">ModuleNotFoundError: librosa</td>
+        <td>The installation cell was not run, or the runtime was reset.</td>
+        <td class="fix-col">Re-run Cell 1 (<code>!pip install librosa soundfile openpyxl</code>). Colab resets installations on runtime restart.</td>
+      </tr>
+      <tr>
+        <td class="err-col">Spectrogram shows only noise, no call</td>
+        <td>The noise profile captured call energy (species was calling within first second).</td>
+        <td class="fix-col">Change <code>noise_start_time</code> and <code>noise_end_time</code> to a segment that contains only background noise (listen to the recording first).</td>
+      </tr>
+      <tr>
+        <td class="err-col">Drive mount popup doesn't appear</td>
+        <td>Browser is blocking popups from colab.research.google.com.</td>
+        <td class="fix-col">Allow popups for colab.research.google.com in your browser settings, then re-run the mount cell.</td>
+      </tr>
+      <tr>
+        <td class="err-col">Session disconnected mid-run</td>
+        <td>Colab free tier has idle timeout (~90 min) and GPU session limits (~12 hr).</td>
+        <td class="fix-col">Re-run from Cell 1. The already-saved WAV files in Drive are preserved — they won't be lost.</td>
+      </tr>
+      <tr>
+        <td class="err-col">Output WAV file is very short or empty</td>
+        <td>The noise reduction over-subtracted the signal (denoised audio is near-zero).</td>
+        <td class="fix-col">Increase <code>noise_end_time</code> slightly or use a different segment for noise profiling. Check that the original MP3 is not corrupted.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ── 08 CHECKLIST ── -->
+<div id="checklist" class="sec-header fade-in">
+  <div class="sec-num">08</div>
+  <div class="sec-info">
+    <div class="sec-tag">Before You Submit</div>
+    <div class="sec-title">Run Checklist</div>
+  </div>
+</div>
+
+<div class="fade-in">
+  <ul class="checklist" id="checklist-items">
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Google Drive folder structure matches exactly: <code>FrogCallClassification/Coorg/</code> with all .mp3 files inside.</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Excel file <code>Frog calls_Reference parameters.xlsx</code> is present in <code>FrogCallClassification/</code> (not inside Coorg).</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Colab runtime is set to GPU (Runtime → Change runtime type → T4 GPU).</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Cell 1 (pip install) ran successfully — no red error messages, green ✅ confirmation printed.</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Cell 2A (drive.mount) ran — Drive is mounted and shows "Mounted at /content/mydrive".</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Cell 2B (verify) confirms correct file count and Excel path returns True.</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Excel columns printed and confirmed — script uses the exact column name shown (e.g. 'Speceis' not 'Species').</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Cell 3 (main pipeline) ran — spectrograms appeared inline and console shows summary table.</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>Processed_Audio folder visible in Google Drive with species subfolders and .wav files inside.</span>
+    </li>
+    <li onclick="toggleCheck(this)">
+      <div class="check-box"></div>
+      <span>All classified species and peak frequencies cross-checked against the Excel reference ranges.</span>
+    </li>
+  </ul>
+
+  <div class="alert alert-tip" style="margin-top:24px;">
+    <span class="alert-icon">🎉</span>
+    <div class="alert-body">
+      <strong>You're done!</strong>
+      If all boxes are checked, your pipeline has run successfully. The <code>Processed_Audio/</code> folder in Drive is your labeled bioacoustic dataset — ready for CNN training in Phase 2.
+    </div>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div>Frog Bioacoustics Classification Pipeline &nbsp;·&nbsp; <span>Mohith Akshay Duggirala</span> &nbsp;·&nbsp; Reg. 235819090</div>
+  <div style="margin-top:8px; font-size:.65rem; opacity:.5;">Dept. of Electronics Engineering &nbsp;·&nbsp; Manipal Institute of Technology, Bengaluru &nbsp;·&nbsp; 2024–2025</div>
+</footer>
+
+<script>
+  // ── Scroll reveal ──
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // ── Copy code ──
+  function copyCode(btn, id) {
+    const el = document.getElementById(id);
+    // strip HTML tags to get plain text
+    const text = el.innerText;
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = 'COPIED ✓';
+      btn.classList.add('copied');
+      setTimeout(() => { btn.textContent = 'COPY'; btn.classList.remove('copied'); }, 2000);
+    });
+  }
+
+  // ── Checklist ──
+  function toggleCheck(li) {
+    const box = li.querySelector('.check-box');
+    box.classList.toggle('done');
+    li.classList.toggle('done-item');
+  }
+
+  // ── Prereq card stagger ──
+  document.querySelectorAll('.prereq-card').forEach((c, i) => {
+    c.style.animationDelay = `${i * 0.07}s`;
+  });
+</script>
+</body>
+</html>

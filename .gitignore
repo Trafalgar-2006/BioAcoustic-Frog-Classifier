@@ -1,0 +1,53 @@
+# ── Audio / Data (too large for GitHub) ──────────────────────────────────────
+data/raw/
+data/_coorg_extracted/
+data/_xc_temp/
+data/_inat_temp/
+data/processed/**/*.wav
+data/unclassified/**/*.wav
+data/spectrograms/
+
+# ── Model weights (use releases or Git LFS instead) ──────────────────────────
+models/*.pt
+models/*.pth
+models/*.h5
+
+# ── Generated outputs ─────────────────────────────────────────────────────────
+outputs/spectrograms/
+outputs/*_partial.csv
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# ── Environments ──────────────────────────────────────────────────────────────
+venv/
+env/
+.env
+frogenv/
+*.venv
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ── Logs / temp ───────────────────────────────────────────────────────────────
+*.log
+*.tmp
+fix_excel.py
+test_api.py

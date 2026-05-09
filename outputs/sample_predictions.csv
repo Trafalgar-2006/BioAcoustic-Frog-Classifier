@@ -1,0 +1,1409 @@
+file,species,confidence,flagged
+230825_1915.wav,Raorchestes tuberohumorous,0.998,False
+C1R10W1P1 R.wav,Raorchestes tuberohumorous,0.9943,False
+C1R10W1P1.wav,Raorchestes tuberohumorous,0.9981,False
+C1R10W1P2 R.wav,Raorchestes tuberohumorous,0.862,False
+C1R10W1P2.wav,Raorchestes tuberohumorous,0.9945,False
+C1R10W1P3 R.wav,Raorchestes tuberohumorous,0.9919,False
+C1R10W1P3.wav,Raorchestes tuberohumorous,0.9963,False
+C1R10W1P4 R.wav,Raorchestes tuberohumorous,0.9965,False
+C1R10W1P4.wav,Raorchestes tuberohumorous,0.9971,False
+C1R10W1P5 R.wav,Raorchestes tuberohumorous,0.9963,False
+C1R10W1P5.wav,Raorchestes tuberohumorous,0.9938,False
+C1R10W2P1 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R10W2P1.wav,Raorchestes tuberohumorous,0.9965,False
+C1R10W2P2 R.wav,Raorchestes tuberohumorous,0.9982,False
+C1R10W2P2.wav,Raorchestes tuberohumorous,0.9994,False
+C1R10W2P3 R.wav,Raorchestes tuberohumorous,0.9951,False
+C1R10W2P3.wav,Raorchestes tuberohumorous,0.9862,False
+C1R10W2P4 R.wav,Raorchestes tuberohumorous,0.9816,False
+C1R10W2P4.wav,Raorchestes tuberohumorous,0.9987,False
+C1R10W2P5 R.wav,Raorchestes tuberohumorous,0.9955,False
+C1R10W2P5.wav,Raorchestes tuberohumorous,0.9968,False
+C1R11W1P1 L.wav,Raorchestes tuberohumorous,0.9976,False
+C1R11W1P1 R.wav,Raorchestes tuberohumorous,0.9944,False
+C1R11W1P2 L.wav,Raorchestes tuberohumorous,0.9879,False
+C1R11W1P2 R.wav,Raorchestes tuberohumorous,0.9802,False
+C1R11W1P3 L.wav,Raorchestes tuberohumorous,0.9949,False
+C1R11W1P3 R.wav,Raorchestes tuberohumorous,0.9814,False
+C1R11W1P4 L.wav,Raorchestes tuberohumorous,0.9972,False
+C1R11W1P4 R.wav,Raorchestes tuberohumorous,0.9742,False
+C1R11W1P5 L.wav,Raorchestes tuberohumorous,0.9948,False
+C1R11W1P5 R.wav,Raorchestes tuberohumorous,0.9927,False
+C1R11W2P1 L.wav,Raorchestes tuberohumorous,0.9964,False
+C1R11W2P1 R.wav,Raorchestes tuberohumorous,0.9938,False
+C1R11W2P2 R.wav,Raorchestes tuberohumorous,0.9939,False
+C1R11W2P3 L.wav,Raorchestes tuberohumorous,0.997,False
+C1R11W2P3 R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R11W2P4 L.wav,Raorchestes tuberohumorous,0.9978,False
+C1R11W2P4 R.wav,Raorchestes tuberohumorous,0.9963,False
+C1R11W2P5 L.wav,Raorchestes tuberohumorous,0.9981,False
+C1R11W2P5 R.wav,Raorchestes tuberohumorous,0.9971,False
+C1R12W1P1 L.wav,Raorchestes tuberohumorous,0.987,False
+C1R12W1P1 R.wav,Raorchestes tuberohumorous,0.9945,False
+C1R12W1P2 L.wav,Raorchestes tuberohumorous,0.9821,False
+C1R12W1P2 R.wav,Raorchestes tuberohumorous,0.9145,False
+C1R12W1P3 L.wav,Raorchestes tuberohumorous,0.9771,False
+C1R12W1P3 R.wav,Raorchestes tuberohumorous,0.996,False
+C1R12W1P4 L.wav,Raorchestes tuberohumorous,0.998,False
+C1R12W1P4 R.wav,Raorchestes tuberohumorous,0.9944,False
+C1R12W1P5 L.wav,Raorchestes tuberohumorous,0.9617,False
+C1R12W1P5 R.wav,Raorchestes tuberohumorous,0.889,False
+C1R12W2P1 L.wav,Raorchestes tuberohumorous,0.9968,False
+C1R12W2P1 R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R12W2P2 L.wav,Raorchestes tuberohumorous,0.9982,False
+C1R12W2P2 R.wav,Raorchestes tuberohumorous,0.9986,False
+C1R12W2P3 L.wav,Raorchestes tuberohumorous,0.9987,False
+C1R12W2P3 R.wav,Raorchestes tuberohumorous,0.9592,False
+C1R12W2P4 L.wav,Raorchestes tuberohumorous,0.9705,False
+C1R12W2P4 R.wav,Raorchestes tuberohumorous,0.9873,False
+C1R12W2P5 L.wav,Raorchestes tuberohumorous,0.9263,False
+C1R12W2P5 R.wav,Raorchestes tuberohumorous,0.9398,False
+C1R13W1P1 L.wav,Raorchestes tuberohumorous,0.9951,False
+C1R13W1P1 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R13W1P2 L.wav,Raorchestes tuberohumorous,0.9831,False
+C1R13W1P2 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R13W1P3 L.wav,Raorchestes tuberohumorous,0.9916,False
+C1R13W1P3 R.wav,Raorchestes tuberohumorous,0.9933,False
+C1R13W1P4 L.wav,Raorchestes tuberohumorous,0.9952,False
+C1R13W1P4 R.wav,Raorchestes tuberohumorous,0.9939,False
+C1R13W1P5 L.wav,Raorchestes tuberohumorous,0.9948,False
+C1R13W1P5 R.wav,Raorchestes tuberohumorous,0.9939,False
+C1R13W2P1 L.wav,Raorchestes tuberohumorous,0.9976,False
+C1R13W2P1 R.wav,Raorchestes tuberohumorous,0.9978,False
+C1R13W2P2 L.wav,Raorchestes tuberohumorous,0.9966,False
+C1R13W2P2 R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R13W2P3 L.wav,Raorchestes tuberohumorous,0.9938,False
+C1R13W2P3 R.wav,Raorchestes tuberohumorous,0.9839,False
+C1R13W2P4 L.wav,Raorchestes tuberohumorous,0.9463,False
+C1R13W2P4 R.wav,Raorchestes tuberohumorous,0.9881,False
+C1R13W2P5 L.wav,Raorchestes tuberohumorous,0.9957,False
+C1R13W2P5 R.wav,Raorchestes tuberohumorous,0.998,False
+C1R14W1P1 L.wav,Raorchestes tuberohumorous,0.9922,False
+C1R14W1P1 R.wav,Raorchestes tuberohumorous,0.9667,False
+C1R14W1P2 L.wav,Raorchestes tuberohumorous,0.9968,False
+C1R14W1P2 R.wav,Raorchestes tuberohumorous,0.9966,False
+C1R14W1P3 L.wav,Raorchestes tuberohumorous,0.9972,False
+C1R14W1P3 R.wav,Raorchestes tuberohumorous,0.9827,False
+C1R14W1P4 L.wav,Raorchestes tuberohumorous,0.985,False
+C1R14W1P4 R.wav,Raorchestes tuberohumorous,0.9634,False
+C1R14W1P5 L.wav,Raorchestes tuberohumorous,0.9957,False
+C1R14W1P5 R.wav,Raorchestes tuberohumorous,0.9974,False
+C1R14W2P1 L.wav,Raorchestes tuberohumorous,0.9984,False
+C1R14W2P1 R.wav,Raorchestes tuberohumorous,0.9961,False
+C1R14W2P2 L.wav,Raorchestes tuberohumorous,0.9956,False
+C1R14W2P2 R.wav,Raorchestes tuberohumorous,0.9925,False
+C1R14W2P3 L.wav,Raorchestes tuberohumorous,0.9962,False
+C1R14W2P3 R.wav,Raorchestes tuberohumorous,0.9925,False
+C1R14W2P4 L.wav,Raorchestes tuberohumorous,0.992,False
+C1R15W1P1 L.wav,Raorchestes tuberohumorous,0.9932,False
+C1R15W1P1 R.wav,Raorchestes tuberohumorous,0.9953,False
+C1R15W1P2 L.wav,Raorchestes tuberohumorous,0.9929,False
+C1R15W1P2 R.wav,Raorchestes tuberohumorous,0.9247,False
+C1R15W1P3 L.wav,Raorchestes tuberohumorous,0.9907,False
+C1R15W1P3 R.wav,Raorchestes tuberohumorous,0.9922,False
+C1R15W1P4 L.wav,Raorchestes tuberohumorous,0.9603,False
+C1R15W1P4 R.wav,Raorchestes tuberohumorous,0.9965,False
+C1R15W2P1 L.wav,Raorchestes tuberohumorous,0.9708,False
+C1R15W2P1 R.wav,Raorchestes tuberohumorous,0.9705,False
+C1R15W2P2 L.wav,Raorchestes tuberohumorous,0.9412,False
+C1R15W2P2 R.wav,Raorchestes tuberohumorous,0.9524,False
+C1R15W2P3 L.wav,Raorchestes tuberohumorous,0.9944,False
+C1R15W2P3 R.wav,Raorchestes tuberohumorous,0.9866,False
+C1R15W2P4 L.wav,Raorchestes tuberohumorous,0.9645,False
+C1R15W2P4 R.wav,Raorchestes tuberohumorous,0.9044,False
+C1R15W2P5 L.wav,Raorchestes tuberohumorous,0.9934,False
+C1R15W2P5 R.wav,Raorchestes tuberohumorous,0.9799,False
+C1R16W1P1 L.wav,Raorchestes tuberohumorous,0.9517,False
+C1R16W1P1 R.wav,Other,0.6584,True
+C1R16W1P2 L.wav,Raorchestes tuberohumorous,0.9925,False
+C1R16W1P2 R.wav,Raorchestes tuberohumorous,0.9944,False
+C1R16W1P3 L.wav,Raorchestes tuberohumorous,0.9745,False
+C1R16W1P3 R.wav,Raorchestes tuberohumorous,0.9609,False
+C1R16W1P4 L.wav,Raorchestes tuberohumorous,0.994,False
+C1R16W1P4 R.wav,Raorchestes tuberohumorous,0.9952,False
+C1R16W1P5 L.wav,Raorchestes tuberohumorous,0.9871,False
+C1R16W1P5 R.wav,Raorchestes tuberohumorous,0.9642,False
+C1R16W2P1 L.wav,Raorchestes tuberohumorous,0.9959,False
+C1R16W2P1 R.wav,Raorchestes tuberohumorous,0.9915,False
+C1R16W2P2 L.wav,Raorchestes tuberohumorous,0.9975,False
+C1R16W2P2 R.wav,Raorchestes tuberohumorous,0.9958,False
+C1R16W2P3 L.wav,Raorchestes tuberohumorous,0.9911,False
+C1R16W2P3 R.wav,Raorchestes tuberohumorous,0.9628,False
+C1R16W2P4 L.wav,Raorchestes tuberohumorous,0.9787,False
+C1R16W2P4 R.wav,Raorchestes tuberohumorous,0.9928,False
+C1R16W2P5 L.wav,Raorchestes tuberohumorous,0.9962,False
+C1R16W2P5 R.wav,Raorchestes tuberohumorous,0.9965,False
+C1R17W1P1 L.wav,Raorchestes tuberohumorous,0.9957,False
+C1R17W1P1 R.wav,Raorchestes tuberohumorous,0.9965,False
+C1R17W1P1L.wav,Raorchestes tuberohumorous,0.9957,False
+C1R17W1P1R.wav,Raorchestes tuberohumorous,0.9965,False
+C1R17W1P2 L.wav,Raorchestes tuberohumorous,0.997,False
+C1R17W1P2 R.wav,Raorchestes tuberohumorous,0.9958,False
+C1R17W1P2L.wav,Raorchestes tuberohumorous,0.997,False
+C1R17W1P2R.wav,Raorchestes tuberohumorous,0.9958,False
+C1R17W1P3 L.wav,Raorchestes tuberohumorous,0.9953,False
+C1R17W1P3 R.wav,Raorchestes tuberohumorous,0.9907,False
+C1R17W1P3L.wav,Raorchestes tuberohumorous,0.9953,False
+C1R17W1P3R.wav,Raorchestes tuberohumorous,0.9907,False
+C1R17W1P4 L.wav,Raorchestes tuberohumorous,0.997,False
+C1R17W1P4 R.wav,Raorchestes tuberohumorous,0.9927,False
+C1R17W1P4L.wav,Raorchestes tuberohumorous,0.997,False
+C1R17W1P4R.wav,Raorchestes tuberohumorous,0.9927,False
+C1R17W1P5 L.wav,Raorchestes tuberohumorous,0.9965,False
+C1R17W1P5 R.wav,Raorchestes tuberohumorous,0.9767,False
+C1R17W1P5L.wav,Raorchestes tuberohumorous,0.9965,False
+C1R17W1P5R.wav,Raorchestes tuberohumorous,0.9767,False
+C1R17W2P1 L.wav,Raorchestes tuberohumorous,0.9955,False
+C1R17W2P1 R.wav,Raorchestes tuberohumorous,0.9951,False
+C1R17W2P1L.wav,Raorchestes tuberohumorous,0.9955,False
+C1R17W2P1R.wav,Raorchestes tuberohumorous,0.9951,False
+C1R17W2P2 L.wav,Raorchestes tuberohumorous,0.9969,False
+C1R17W2P2 R.wav,Raorchestes tuberohumorous,0.9441,False
+C1R17W2P2L.wav,Raorchestes tuberohumorous,0.9969,False
+C1R17W2P2R.wav,Raorchestes tuberohumorous,0.9441,False
+C1R17W2P3 L.wav,Raorchestes tuberohumorous,0.9981,False
+C1R17W2P3 R.wav,Raorchestes tuberohumorous,0.9932,False
+C1R17W2P3L.wav,Raorchestes tuberohumorous,0.9981,False
+C1R17W2P3R.wav,Raorchestes tuberohumorous,0.9932,False
+C1R17W2P4 L.wav,Raorchestes tuberohumorous,0.8746,False
+C1R17W2P4 R.wav,Raorchestes tuberohumorous,0.7151,True
+C1R17W2P4L.wav,Raorchestes tuberohumorous,0.8746,False
+C1R17W2P4R.wav,Raorchestes tuberohumorous,0.7151,True
+C1R17W2P5 L.wav,Raorchestes tuberohumorous,0.9972,False
+C1R17W2P5 R.wav,Raorchestes tuberohumorous,0.9079,False
+C1R17W2P5L.wav,Raorchestes tuberohumorous,0.9972,False
+C1R17W2P5R.wav,Raorchestes tuberohumorous,0.9079,False
+C1R18W1P1 L.wav,Raorchestes tuberohumorous,0.9975,False
+C1R18W1P1 R.wav,Raorchestes tuberohumorous,0.9947,False
+C1R18W1P2 L.wav,Raorchestes tuberohumorous,0.9979,False
+C1R18W1P2 R.wav,Raorchestes tuberohumorous,0.9861,False
+C1R18W1P3 L.wav,Raorchestes tuberohumorous,0.996,False
+C1R18W1P3 R.wav,Raorchestes tuberohumorous,0.9982,False
+C1R18W1P4 L.wav,Raorchestes tuberohumorous,0.9971,False
+C1R18W1P4 R.wav,Raorchestes tuberohumorous,0.9976,False
+C1R18W1P5 L.wav,Raorchestes tuberohumorous,0.9973,False
+C1R18W1P5 R.wav,Raorchestes tuberohumorous,0.9981,False
+C1R18W2P1 L.wav,Raorchestes tuberohumorous,0.9964,False
+C1R18W2P1 R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R18W2P2 L.wav,Raorchestes tuberohumorous,0.9961,False
+C1R18W2P2 R.wav,Raorchestes tuberohumorous,0.9978,False
+C1R18W2P3 L.wav,Raorchestes tuberohumorous,0.9977,False
+C1R18W2P3 R.wav,Raorchestes tuberohumorous,0.9977,False
+C1R18W2P4 L.wav,Raorchestes tuberohumorous,0.9961,False
+C1R18W2P4 R.wav,Raorchestes tuberohumorous,0.9975,False
+C1R18W2P5 L.wav,Raorchestes tuberohumorous,0.9969,False
+C1R18W2P5 R.wav,Raorchestes tuberohumorous,0.9985,False
+C1R19W1P1L.wav,Raorchestes tuberohumorous,0.9833,False
+C1R19W1P1R.wav,Raorchestes tuberohumorous,0.9921,False
+C1R19W1P2L.wav,Raorchestes tuberohumorous,0.9986,False
+C1R19W1P2R.wav,Raorchestes tuberohumorous,0.81,False
+C1R19W1P3L.wav,Raorchestes tuberohumorous,0.8678,False
+C1R19W1P3R.wav,Raorchestes tuberohumorous,0.9841,False
+C1R19W1P4L.wav,Raorchestes tuberohumorous,0.8343,False
+C1R19W1P4R.wav,Raorchestes tuberohumorous,0.997,False
+C1R19W1P5L.wav,Raorchestes tuberohumorous,0.9979,False
+C1R19W1P5R.wav,Raorchestes tuberohumorous,0.9842,False
+C1R19W2P1L.wav,Raorchestes tuberohumorous,0.9974,False
+C1R19W2P1R.wav,Raorchestes tuberohumorous,0.9507,False
+C1R19W2P2L.wav,Raorchestes tuberohumorous,0.9967,False
+C1R19W2P2R.wav,Raorchestes tuberohumorous,0.9824,False
+C1R19W2P3L.wav,Raorchestes tuberohumorous,0.9953,False
+C1R19W2P3R.wav,Raorchestes tuberohumorous,0.9508,False
+C1R19W2P4L.wav,Raorchestes tuberohumorous,0.9988,False
+C1R19W2P4R.wav,Raorchestes tuberohumorous,0.9985,False
+C1R19W2P5L.wav,Raorchestes tuberohumorous,0.9972,False
+C1R19W2P5R.wav,Raorchestes tuberohumorous,0.9828,False
+C1R1S1P1_L1.wav,Raorchestes tuberohumorous,0.9969,False
+C1R1S1P1_R1.wav,Raorchestes tuberohumorous,0.9967,False
+C1R1S1P2_L1.wav,Raorchestes tuberohumorous,0.9813,False
+C1R1S1P2_R1.wav,Raorchestes tuberohumorous,0.9986,False
+C1R1S1P3_L1.wav,Raorchestes tuberohumorous,0.9964,False
+C1R1S1P3_R1.wav,Raorchestes tuberohumorous,0.9849,False
+C1R1S1P4_L1.wav,Raorchestes tuberohumorous,0.9982,False
+C1R1S1P4_R1.wav,Raorchestes tuberohumorous,0.9917,False
+C1R1S1P5_L1.wav,Raorchestes tuberohumorous,0.9913,False
+C1R1S1P5_R1.wav,Raorchestes tuberohumorous,0.987,False
+C1R1S2P1_L1.wav,Raorchestes tuberohumorous,0.9962,False
+C1R1S2P1_R1.wav,Raorchestes tuberohumorous,0.9932,False
+C1R1S2P2_L1.wav,Raorchestes tuberohumorous,0.9957,False
+C1R1S2P2_R1.wav,Raorchestes tuberohumorous,0.9915,False
+C1R1S2P3_L1.wav,Raorchestes tuberohumorous,0.9973,False
+C1R1S2P3_R1.wav,Raorchestes tuberohumorous,0.9952,False
+C1R1S2P4_L1.wav,Raorchestes tuberohumorous,0.9974,False
+C1R1S2P4_R1.wav,Raorchestes tuberohumorous,0.9978,False
+C1R1S2P5_L1.wav,Raorchestes tuberohumorous,0.9941,False
+C1R1S2P5_R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R20W1P1 L.wav,Raorchestes tuberohumorous,0.9947,False
+C1R20W1P1 R.wav,Raorchestes tuberohumorous,0.9969,False
+C1R20W1P2 L.wav,Raorchestes tuberohumorous,0.9451,False
+C1R20W1P2 R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R20W1P3 L.wav,Raorchestes tuberohumorous,0.9889,False
+C1R20W1P3 R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R20W1P4 L.wav,Raorchestes tuberohumorous,0.9619,False
+C1R20W1P4 R.wav,Raorchestes tuberohumorous,0.9963,False
+C1R20W1P5 L.wav,Raorchestes tuberohumorous,0.8012,False
+C1R20W1P5 R.wav,Raorchestes tuberohumorous,0.9464,False
+C1R20W2P1 L.wav,Raorchestes tuberohumorous,0.9948,False
+C1R20W2P1 R.wav,Raorchestes tuberohumorous,0.9968,False
+C1R20W2P2 L..wav,Raorchestes tuberohumorous,0.9959,False
+C1R20W2P2 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R20W2P3 L..wav,Raorchestes tuberohumorous,0.9956,False
+C1R20W2P3 R.wav,Raorchestes tuberohumorous,0.9973,False
+C1R20W2P4 L..wav,Raorchestes tuberohumorous,0.9981,False
+C1R20W2P4 R.wav,Raorchestes tuberohumorous,0.9987,False
+C1R20W2P5 L..wav,Raorchestes tuberohumorous,0.9957,False
+C1R20W2P5 R.wav,Raorchestes tuberohumorous,0.9978,False
+C1R21W1P1 L.wav,Raorchestes tuberohumorous,0.9635,False
+C1R21W1P1 R.wav,Raorchestes tuberohumorous,0.9682,False
+C1R21W1P2 L.wav,Raorchestes tuberohumorous,0.9126,False
+C1R21W1P2 R.wav,Raorchestes tuberohumorous,0.9917,False
+C1R21W1P3 L.wav,Raorchestes tuberohumorous,0.9943,False
+C1R21W1P3 R.wav,Raorchestes tuberohumorous,0.9899,False
+C1R21W1P4 L.wav,Raorchestes tuberohumorous,0.9627,False
+C1R21W1P4 R.wav,Raorchestes tuberohumorous,0.9969,False
+C1R21W1P5 L.wav,Raorchestes tuberohumorous,0.9822,False
+C1R21W1P5 R.wav,Raorchestes tuberohumorous,0.9924,False
+C1R21W2P1 L.wav,Raorchestes tuberohumorous,0.9871,False
+C1R21W2P1 R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R21W2P2 L.wav,Raorchestes tuberohumorous,0.9961,False
+C1R21W2P2 R.wav,Raorchestes tuberohumorous,0.9802,False
+C1R21W2P3 L.wav,Raorchestes tuberohumorous,0.9969,False
+C1R21W2P3 R.wav,Raorchestes tuberohumorous,0.9158,False
+C1R21W2P4 L.wav,Raorchestes tuberohumorous,0.9948,False
+C1R21W2P4 R.wav,Raorchestes tuberohumorous,0.995,False
+C1R21W2P5 L.wav,Raorchestes tuberohumorous,0.9957,False
+C1R21W2P5 R.wav,Raorchestes tuberohumorous,0.9726,False
+C1R22W1P1L.wav,Raorchestes tuberohumorous,0.997,False
+C1R22W1P1R.wav,Raorchestes tuberohumorous,0.9987,False
+C1R22W1P2L.wav,Raorchestes tuberohumorous,0.998,False
+C1R22W1P2R.wav,Raorchestes tuberohumorous,0.998,False
+C1R22W1P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C1R22W1P3R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R22W1P4L.wav,Raorchestes tuberohumorous,0.998,False
+C1R22W1P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R22W1P5L.wav,Raorchestes tuberohumorous,0.9929,False
+C1R22W1P5R.wav,Raorchestes tuberohumorous,0.9962,False
+C1R22W2P1L.wav,Raorchestes tuberohumorous,0.9967,False
+C1R22W2P1R.wav,Raorchestes tuberohumorous,0.9961,False
+C1R22W2P2L.wav,Raorchestes tuberohumorous,0.9952,False
+C1R22W2P2R.wav,Raorchestes tuberohumorous,0.9915,False
+C1R22W2P3L.wav,Raorchestes tuberohumorous,0.997,False
+C1R22W2P3R.wav,Raorchestes tuberohumorous,0.9967,False
+C1R23W1P1 L.wav,Raorchestes tuberohumorous,0.9965,False
+C1R23W1P2 L.wav,Raorchestes tuberohumorous,0.9954,False
+C1R23W1P3 L.wav,Raorchestes tuberohumorous,0.9982,False
+C1R23W1P4 L.wav,Raorchestes tuberohumorous,0.9975,False
+C1R23W2P1R.wav,Raorchestes tuberohumorous,0.9964,False
+C1R23W2P2L.wav,Raorchestes tuberohumorous,0.998,False
+C1R23W2P3L.wav,Raorchestes tuberohumorous,0.9959,False
+C1R23W2P4L.wav,Raorchestes tuberohumorous,0.9973,False
+C1R23W2P5L.wav,Raorchestes tuberohumorous,0.996,False
+C1R23W3P2R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R23W3P3R.wav,Raorchestes tuberohumorous,0.9904,False
+C1R23W3P4R.wav,Raorchestes tuberohumorous,0.9974,False
+C1R23W3P5R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R24W1P1 L.wav,Raorchestes tuberohumorous,0.9938,False
+C1R24W1P1 R.wav,Raorchestes tuberohumorous,0.9962,False
+C1R24W1P2 L..wav,Raorchestes tuberohumorous,0.9977,False
+C1R24W1P2 R.wav,Raorchestes tuberohumorous,0.9952,False
+C1R24W1P3 L.wav,Raorchestes tuberohumorous,0.9979,False
+C1R24W1P3 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R24W1P4 R.wav,Raorchestes tuberohumorous,0.999,False
+C1R24W1P5 L.wav,Raorchestes tuberohumorous,0.9912,False
+C1R24W1P5 R.wav,Raorchestes tuberohumorous,0.9984,False
+C1R24W2P1 L.wav,Raorchestes tuberohumorous,0.9967,False
+C1R24W2P1 R.wav,Raorchestes tuberohumorous,0.984,False
+C1R24W2P2 L.wav,Raorchestes tuberohumorous,0.9979,False
+C1R24W2P2 R.wav,Raorchestes tuberohumorous,0.998,False
+C1R24W2P3 L.wav,Raorchestes tuberohumorous,0.9902,False
+C1R24W2P3 R.wav,Raorchestes tuberohumorous,0.997,False
+C1R24W2P4 L.wav,Raorchestes tuberohumorous,0.9962,False
+C1R24W2P4 R.wav,Raorchestes tuberohumorous,0.9944,False
+C1R24W2P5 L.wav,Raorchestes tuberohumorous,0.9923,False
+C1R24W2P5 R.wav,Raorchestes tuberohumorous,0.9888,False
+C1R25W1P1 L.wav,Raorchestes tuberohumorous,0.9982,False
+C1R25W1P1 R.wav,Raorchestes tuberohumorous,0.9982,False
+C1R25W1P2 L.wav,Raorchestes tuberohumorous,0.9978,False
+C1R25W1P2 R.wav,Raorchestes tuberohumorous,0.9982,False
+C1R25W1P3 L.wav,Raorchestes tuberohumorous,0.998,False
+C1R25W1P3 R.wav,Raorchestes tuberohumorous,0.9969,False
+C1R25W1P4 L.wav,Raorchestes tuberohumorous,0.9986,False
+C1R25W1P4 R.wav,Raorchestes tuberohumorous,0.9993,False
+C1R25W1P5 L.wav,Raorchestes tuberohumorous,0.9941,False
+C1R25W1P5 R.wav,Raorchestes tuberohumorous,0.9972,False
+C1R25W2P1 L.wav,Raorchestes tuberohumorous,0.9983,False
+C1R25W2P1 R.wav,Raorchestes tuberohumorous,0.998,False
+C1R25W2P2 L.wav,Raorchestes tuberohumorous,0.9983,False
+C1R25W2P2 R.wav,Raorchestes tuberohumorous,0.9985,False
+C1R25W2P3 L.wav,Raorchestes tuberohumorous,0.9982,False
+C1R25W2P3 R.wav,Raorchestes tuberohumorous,0.9971,False
+C1R25W2P4 L.wav,Raorchestes tuberohumorous,0.997,False
+C1R25W2P4 R.wav,Raorchestes tuberohumorous,0.9974,False
+C1R26W1P1 L.wav,Raorchestes tuberohumorous,0.9983,False
+C1R26W1P1 R.wav,Raorchestes tuberohumorous,0.9992,False
+C1R26W1P2 L.wav,Raorchestes tuberohumorous,0.9973,False
+C1R26W1P2 R.wav,Raorchestes tuberohumorous,0.9974,False
+C1R26W1P3 L.wav,Raorchestes tuberohumorous,0.9906,False
+C1R26W1P3 R.wav,Raorchestes tuberohumorous,0.9985,False
+C1R26W1P4 L.wav,Raorchestes tuberohumorous,0.998,False
+C1R26W1P4 R.wav,Raorchestes tuberohumorous,0.9983,False
+C1R26W1P5 L.wav,Raorchestes tuberohumorous,0.997,False
+C1R26W1P5 R .wav,Raorchestes tuberohumorous,0.9963,False
+C1R26W2P1 L.wav,Raorchestes tuberohumorous,0.9904,False
+C1R26W2P1 R.wav,Raorchestes tuberohumorous,0.9968,False
+C1R26W2P2 L..wav,Raorchestes tuberohumorous,0.9933,False
+C1R26W2P2 R.wav,Raorchestes tuberohumorous,0.9946,False
+C1R26W2P3 L..wav,Raorchestes tuberohumorous,0.9921,False
+C1R26W2P3 R.wav,Raorchestes tuberohumorous,0.9859,False
+C1R26W2P4 L..wav,Raorchestes tuberohumorous,0.9905,False
+C1R26W2P4 R.wav,Raorchestes tuberohumorous,0.9942,False
+C1R2S1P1_L1.wav,Raorchestes tuberohumorous,0.9968,False
+C1R2S1P1_R1.wav,Raorchestes tuberohumorous,0.9932,False
+C1R2S1P2_L1.wav,Raorchestes tuberohumorous,0.9989,False
+C1R2S1P2_R1.wav,Raorchestes tuberohumorous,0.9959,False
+C1R2S1P3_L1.wav,Raorchestes tuberohumorous,0.9953,False
+C1R2S1P3_R1.wav,Raorchestes tuberohumorous,0.9924,False
+C1R2S1P4_L1.wav,Raorchestes tuberohumorous,0.9954,False
+C1R2S1P4_R1.wav,Raorchestes tuberohumorous,0.9989,False
+C1R2S1P5_L1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R2S1P5_R1.wav,Raorchestes tuberohumorous,0.9971,False
+C1R2S2P1_L1.wav,Raorchestes tuberohumorous,0.9944,False
+C1R2S2P1_R1.wav,Raorchestes tuberohumorous,0.9915,False
+C1R2S2P2_L1.wav,Raorchestes tuberohumorous,0.9941,False
+C1R2S2P2_R1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R2S2P3_L1.wav,Raorchestes tuberohumorous,0.994,False
+C1R2S2P3_R1.wav,Raorchestes tuberohumorous,0.9954,False
+C1R2S2P4_L1.wav,Raorchestes tuberohumorous,0.9947,False
+C1R2S2P4_R1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R2S2P5_L1.wav,Raorchestes tuberohumorous,0.9963,False
+C1R2S2P5_R1.wav,Raorchestes tuberohumorous,0.9987,False
+C1R3W1P1-L1.wav,Raorchestes tuberohumorous,0.9947,False
+C1R3W1P1-R1.wav,Raorchestes tuberohumorous,0.9921,False
+C1R3W1P2-L1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R3W1P2-R1.wav,Raorchestes tuberohumorous,0.9971,False
+C1R3W1P3-L1.wav,Raorchestes tuberohumorous,0.9972,False
+C1R3W1P3-R1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R3W1P4-L1.wav,Raorchestes tuberohumorous,0.9938,False
+C1R3W1P4-R1.wav,Raorchestes tuberohumorous,0.9977,False
+C1R3W1P5-L1.wav,Raorchestes tuberohumorous,0.9795,False
+C1R3W1P5-R1.wav,Raorchestes tuberohumorous,0.9943,False
+C1R3W2P1-L1.wav,Raorchestes tuberohumorous,0.996,False
+C1R3W2P1-R1.wav,Raorchestes tuberohumorous,0.988,False
+C1R3W2P2-L1.wav,Raorchestes tuberohumorous,0.996,False
+C1R3W2P2-R1.wav,Raorchestes tuberohumorous,0.9969,False
+C1R3W2P3-L1.wav,Raorchestes tuberohumorous,0.732,True
+C1R3W2P3-R1.wav,Raorchestes tuberohumorous,0.998,False
+C1R3W2P4-L1.wav,Raorchestes tuberohumorous,0.9947,False
+C1R3W2P4-R1.wav,Raorchestes tuberohumorous,0.9974,False
+C1R3W2P5-L1.wav,Raorchestes tuberohumorous,0.9946,False
+C1R3W2P5-R1.wav,Raorchestes tuberohumorous,0.9973,False
+C1R4W1P1-L1.wav,Raorchestes tuberohumorous,0.992,False
+C1R4W1P1-R1.wav,Raorchestes tuberohumorous,0.9928,False
+C1R4W1P2-L1.wav,Raorchestes tuberohumorous,0.9947,False
+C1R4W1P2-R1.wav,Raorchestes tuberohumorous,0.9853,False
+C1R4W1P3-L1.wav,Raorchestes tuberohumorous,0.9959,False
+C1R4W1P3-R1.wav,Raorchestes tuberohumorous,0.9951,False
+C1R4W1P4-L1.wav,Raorchestes tuberohumorous,0.9965,False
+C1R4W1P4-R1.wav,Raorchestes tuberohumorous,0.9976,False
+C1R4W1P5-L1.wav,Raorchestes tuberohumorous,0.9467,False
+C1R4W1P5-R1.wav,Raorchestes tuberohumorous,0.9835,False
+C1R4W2P1-L1.wav,Raorchestes tuberohumorous,0.9974,False
+C1R4W2P1-R1.wav,Raorchestes tuberohumorous,0.9985,False
+C1R4W2P2-L1.wav,Raorchestes tuberohumorous,0.9964,False
+C1R4W2P2-R1.wav,Raorchestes tuberohumorous,0.9966,False
+C1R4W2P3-L1.wav,Raorchestes tuberohumorous,0.9966,False
+C1R4W2P3-R1.wav,Raorchestes tuberohumorous,0.9936,False
+C1R4W2P4-L1.wav,Raorchestes tuberohumorous,0.9954,False
+C1R4W2P4-R1.wav,Raorchestes tuberohumorous,0.9937,False
+C1R4W2P5-L1.wav,Raorchestes tuberohumorous,0.994,False
+C1R4W2P5-R1.wav,Raorchestes tuberohumorous,0.9946,False
+C1R4W3P1-L1.wav,Raorchestes tuberohumorous,0.9962,False
+C1R4W3P1-R1.wav,Raorchestes tuberohumorous,0.9978,False
+C1R4W4P1-L1.wav,Raorchestes tuberohumorous,0.996,False
+C1R4W4P1-R1.wav,Raorchestes tuberohumorous,0.9972,False
+C1R5W1P1 L1.wav,Raorchestes tuberohumorous,0.9962,False
+C1R5W1P1 R1.wav,Raorchestes tuberohumorous,0.9978,False
+C1R5W1P2 L1.wav,Raorchestes tuberohumorous,0.9975,False
+C1R5W1P2 R1.wav,Raorchestes tuberohumorous,0.997,False
+C1R5W1P3 L1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R5W1P3 R1.wav,Raorchestes tuberohumorous,0.9987,False
+C1R5W1P4 L1.wav,Raorchestes tuberohumorous,0.9961,False
+C1R5W1P4 R1.wav,Raorchestes tuberohumorous,0.9956,False
+C1R5W2P1 L1.wav,Raorchestes tuberohumorous,0.9977,False
+C1R5W2P1 R1.wav,Raorchestes tuberohumorous,0.9971,False
+C1R5W2P2 L1.wav,Raorchestes tuberohumorous,0.9955,False
+C1R5W2P2 R1.wav,Raorchestes tuberohumorous,0.9966,False
+C1R5W2P3 L1.wav,Raorchestes tuberohumorous,0.9971,False
+C1R5W2P3 R1.wav,Raorchestes tuberohumorous,0.9977,False
+C1R6W1P1 L1.wav,Raorchestes tuberohumorous,0.9983,False
+C1R6W1P1 R1.wav,Raorchestes tuberohumorous,0.9967,False
+C1R6W1P2 L1.wav,Raorchestes tuberohumorous,0.9976,False
+C1R6W1P2 R1.wav,Raorchestes tuberohumorous,0.9963,False
+C1R6W1P3 L1.wav,Raorchestes tuberohumorous,0.9954,False
+C1R6W1P3 R1.wav,Raorchestes tuberohumorous,0.9978,False
+C1R6W1P4 L1.wav,Raorchestes tuberohumorous,0.9901,False
+C1R6W1P4 R1.wav,Raorchestes tuberohumorous,0.9978,False
+C1R6W1P5 L1.wav,Raorchestes tuberohumorous,0.9977,False
+C1R6W1P5 R1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R6W2P1 L1.wav,Raorchestes tuberohumorous,0.9912,False
+C1R6W2P1 R1.wav,Raorchestes tuberohumorous,0.9972,False
+C1R6W2P2 L1.wav,Raorchestes tuberohumorous,0.9986,False
+C1R6W2P2 R1.wav,Raorchestes tuberohumorous,0.9952,False
+C1R6W2P3 L1.wav,Raorchestes tuberohumorous,0.9982,False
+C1R6W2P3 R1.wav,Raorchestes tuberohumorous,0.9987,False
+C1R6W2P4 L1.wav,Raorchestes tuberohumorous,0.9301,False
+C1R6W2P4 R1.wav,Raorchestes tuberohumorous,0.969,False
+C1R6W2P5 L1.wav,Raorchestes tuberohumorous,0.9957,False
+C1R6W2P5 R1.wav,Raorchestes tuberohumorous,0.9968,False
+C1R7W1P1 L1.wav,Raorchestes tuberohumorous,0.9956,False
+C1R7W1P1 R1.wav,Raorchestes tuberohumorous,0.9985,False
+C1R7W1P2 L1.wav,Raorchestes tuberohumorous,0.9972,False
+C1R7W1P2 R1.wav,Raorchestes tuberohumorous,0.9988,False
+C1R7W1P3 L1.wav,Raorchestes tuberohumorous,0.9979,False
+C1R7W1P3 R1.wav,Raorchestes tuberohumorous,0.9991,False
+C1R7W1P4 L1.wav,Raorchestes tuberohumorous,0.9982,False
+C1R7W1P4 R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R7W1P5 L1.wav,Raorchestes tuberohumorous,0.9923,False
+C1R7W1P5 R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R7W2P1 L1.wav,Raorchestes tuberohumorous,0.9889,False
+C1R7W2P1 R1.wav,Raorchestes tuberohumorous,0.9865,False
+C1R7W2P2 L1.wav,Raorchestes tuberohumorous,0.9943,False
+C1R7W2P2 R1.wav,Raorchestes tuberohumorous,0.9961,False
+C1R7W2P3 L1.wav,Raorchestes tuberohumorous,0.9968,False
+C1R7W2P3 R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R7W2P4 L1.wav,Raorchestes tuberohumorous,0.9976,False
+C1R7W2P4 R1.wav,Raorchestes tuberohumorous,0.9983,False
+C1R7W2P5 L1.wav,Raorchestes tuberohumorous,0.9971,False
+C1R7W2P5 R1.wav,Raorchestes tuberohumorous,0.9958,False
+C1R8W1P1 L1.wav,Raorchestes tuberohumorous,0.9974,False
+C1R8W1P1 R1.wav,Raorchestes tuberohumorous,0.9973,False
+C1R8W1P2 L1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R8W1P2 R1.wav,Raorchestes tuberohumorous,0.9983,False
+C1R8W1P3 L1.wav,Raorchestes tuberohumorous,0.9967,False
+C1R8W1P3 R1.wav,Raorchestes tuberohumorous,0.998,False
+C1R8W1P4 L1.wav,Raorchestes tuberohumorous,0.989,False
+C1R8W1P4 R1.wav,Raorchestes tuberohumorous,0.9931,False
+C1R8W1P5 L1.wav,Raorchestes tuberohumorous,0.9926,False
+C1R8W1P5 R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R9W1P1 L1.wav,Raorchestes tuberohumorous,0.9964,False
+C1R9W1P1 R1.wav,Raorchestes tuberohumorous,0.9972,False
+C1R9W1P2 L1.wav,Raorchestes tuberohumorous,0.981,False
+C1R9W1P2 R1.wav,Raorchestes tuberohumorous,0.9966,False
+C1R9W1P3 L1.wav,Raorchestes tuberohumorous,0.994,False
+C1R9W1P3 R1.wav,Raorchestes tuberohumorous,0.9963,False
+C1R9W1P4 L1.wav,Raorchestes tuberohumorous,0.998,False
+C1R9W1P4 R1.wav,Raorchestes tuberohumorous,0.9983,False
+C1R9W1P5 L1.wav,Raorchestes tuberohumorous,0.9977,False
+C1R9W1P5 R1.wav,Raorchestes tuberohumorous,0.9984,False
+C1R9W2P1 L1.wav,Raorchestes tuberohumorous,0.9944,False
+C1R9W2P1 R1.wav,Raorchestes tuberohumorous,0.961,False
+C1R9W2P2 L1.wav,Raorchestes tuberohumorous,0.99,False
+C1R9W2P2 R1.wav,Raorchestes tuberohumorous,0.9982,False
+C1R9W2P3 L1.wav,Raorchestes tuberohumorous,0.9953,False
+C1R9W2P3 R1.wav,Raorchestes tuberohumorous,0.9955,False
+C1R9W2P4 L1.wav,Raorchestes tuberohumorous,0.9017,False
+C1R9W2P4 R1.wav,Raorchestes tuberohumorous,0.9988,False
+C1R9W2P5 L1.wav,Raorchestes tuberohumorous,0.9949,False
+C1R9W2P5 R1.wav,Raorchestes tuberohumorous,0.9954,False
+C2R10W1P1L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R10W1P1R.wav,Raorchestes tuberohumorous,0.9945,False
+C2R10W1P2L.wav,Raorchestes tuberohumorous,0.9965,False
+C2R10W1P2R.wav,Raorchestes tuberohumorous,0.9958,False
+C2R10W1P3L.wav,Raorchestes tuberohumorous,0.9951,False
+C2R10W1P3R.wav,Raorchestes tuberohumorous,0.9948,False
+C2R10W1P4L.wav,Raorchestes tuberohumorous,0.9959,False
+C2R10W1P4R.wav,Raorchestes tuberohumorous,0.9946,False
+C2R10W1P5L.wav,Raorchestes tuberohumorous,0.9944,False
+C2R10W1P5R.wav,Raorchestes tuberohumorous,0.9938,False
+C2R10W2P1L.wav,Raorchestes tuberohumorous,0.9962,False
+C2R10W2P1R.wav,Raorchestes tuberohumorous,0.9975,False
+C2R10W2P2L.wav,Raorchestes tuberohumorous,0.9945,False
+C2R10W2P2R.wav,Raorchestes tuberohumorous,0.9979,False
+C2R10W2P3L.wav,Raorchestes tuberohumorous,0.9949,False
+C2R10W2P3R.wav,Raorchestes tuberohumorous,0.9947,False
+C2R10W2P4L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R10W2P4R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R10W2P5L.wav,Raorchestes tuberohumorous,0.9957,False
+C2R10W2P5R.wav,Raorchestes tuberohumorous,0.9956,False
+C2R11W1P1L.wav,Raorchestes tuberohumorous,0.9948,False
+C2R11W1P1R.wav,Raorchestes tuberohumorous,0.9911,False
+C2R11W1P2L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R11W1P2R.wav,Raorchestes tuberohumorous,0.9975,False
+C2R11W1P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R11W1P3R.wav,Raorchestes tuberohumorous,0.9957,False
+C2R11W1P4L.wav,Raorchestes tuberohumorous,0.9958,False
+C2R11W1P4R.wav,Raorchestes tuberohumorous,0.997,False
+C2R11W1P5L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R11W1P5R.wav,Raorchestes tuberohumorous,0.9944,False
+C2R11W2P1L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R11W2P1R.wav,Raorchestes tuberohumorous,0.9956,False
+C2R11W2P2L.wav,Raorchestes tuberohumorous,0.9949,False
+C2R11W2P2R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R11W2P3L.wav,Raorchestes tuberohumorous,0.9964,False
+C2R11W2P3R.wav,Raorchestes tuberohumorous,0.9962,False
+C2R11W2P4L.wav,Raorchestes tuberohumorous,0.9968,False
+C2R11W2P4R.wav,Raorchestes tuberohumorous,0.997,False
+C2R11W2P5L.wav,Raorchestes tuberohumorous,0.9983,False
+C2R11W2P5R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R12W1P1L.wav,Raorchestes tuberohumorous,0.9965,False
+C2R12W1P1R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R12W1P2L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R12W1P2R.wav,Raorchestes tuberohumorous,0.9967,False
+C2R12W1P3L.wav,Raorchestes tuberohumorous,0.9952,False
+C2R12W1P3R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R12W1P4L.wav,Raorchestes tuberohumorous,0.9894,False
+C2R12W1P4R.wav,Raorchestes tuberohumorous,0.9835,False
+C2R12W1P5L.wav,Raorchestes tuberohumorous,0.9918,False
+C2R12W1P5R.wav,Raorchestes tuberohumorous,0.9955,False
+C2R12W2P1L.wav,Raorchestes tuberohumorous,0.9947,False
+C2R12W2P1R.wav,Raorchestes tuberohumorous,0.996,False
+C2R12W2P2L.wav,Raorchestes tuberohumorous,0.9948,False
+C2R12W2P2R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R12W2P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R12W2P3R.wav,Raorchestes tuberohumorous,0.998,False
+C2R12W2P4L.wav,Raorchestes tuberohumorous,0.9945,False
+C2R12W2P4R.wav,Raorchestes tuberohumorous,0.9957,False
+C2R12W2P5L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R12W2P5R.wav,Raorchestes tuberohumorous,0.9982,False
+C2R13W1P1L.wav,Raorchestes tuberohumorous,0.9951,False
+C2R13W1P1R.wav,Raorchestes tuberohumorous,0.9931,False
+C2R13W1P2L.wav,Raorchestes tuberohumorous,0.9617,False
+C2R13W1P2R.wav,Raorchestes tuberohumorous,0.9916,False
+C2R13W1P3L.wav,Raorchestes tuberohumorous,0.995,False
+C2R13W1P3R.wav,Raorchestes tuberohumorous,0.9948,False
+C2R13W1P4L.wav,Raorchestes tuberohumorous,0.9941,False
+C2R13W1P4R.wav,Raorchestes tuberohumorous,0.9953,False
+C2R13W1P5L.wav,Raorchestes tuberohumorous,0.9957,False
+C2R13W1P5R.wav,Raorchestes tuberohumorous,0.9951,False
+C2R13W2P1L.wav,Raorchestes tuberohumorous,0.9944,False
+C2R13W2P1R.wav,Raorchestes tuberohumorous,0.995,False
+C2R13W2P2L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R13W2P2R.wav,Raorchestes tuberohumorous,0.997,False
+C2R13W2P3L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R13W2P3R.wav,Raorchestes tuberohumorous,0.9963,False
+C2R13W2P4L.wav,Raorchestes tuberohumorous,0.9772,False
+C2R13W2P4R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R13W2P5L.wav,Raorchestes tuberohumorous,0.9936,False
+C2R13W2P5R.wav,Raorchestes tuberohumorous,0.9737,False
+C2R14W1P1 L.wav,Raorchestes tuberohumorous,0.9958,False
+C2R14W1P1 R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R14W1P2 L.wav,Raorchestes tuberohumorous,0.9961,False
+C2R14W1P2 R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R14W1P3 L.wav,Raorchestes tuberohumorous,0.9988,False
+C2R14W1P3 R.wav,Raorchestes tuberohumorous,0.9917,False
+C2R14W1P4 L.wav,Raorchestes tuberohumorous,0.9848,False
+C2R14W1P4 R.wav,Raorchestes tuberohumorous,0.9987,False
+C2R14W1P5 L.wav,Raorchestes tuberohumorous,0.8821,False
+C2R14W1P5 R.wav,Raorchestes tuberohumorous,0.8887,False
+C2R14W2P1 L.wav,Raorchestes tuberohumorous,0.9756,False
+C2R14W2P1 R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R14W2P2 L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R14W2P2 R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R14W2P3 L.wav,Raorchestes tuberohumorous,0.9969,False
+C2R14W2P3 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R14W2P4 L.wav,Raorchestes tuberohumorous,0.9979,False
+C2R14W2P4 R.wav,Raorchestes tuberohumorous,0.9852,False
+C2R15W1P1 L.wav,Raorchestes tuberohumorous,0.9927,False
+C2R15W1P1 R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R15W1P2 L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R15W1P2 R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R15W1P3 L.wav,Raorchestes tuberohumorous,0.9954,False
+C2R15W1P3 R.wav,Raorchestes tuberohumorous,0.9989,False
+C2R15W1P4 L.wav,Raorchestes tuberohumorous,0.9972,False
+C2R15W1P4 R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R15W2P1 L.wav,Raorchestes tuberohumorous,0.9952,False
+C2R15W2P2 L.wav,Raorchestes tuberohumorous,0.9953,False
+C2R15W2P2 R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R15W2P3 L.wav,Raorchestes tuberohumorous,0.9931,False
+C2R15W2P3 R.wav,Raorchestes tuberohumorous,0.9949,False
+C2R15W2P4 L.wav,Raorchestes tuberohumorous,0.9901,False
+C2R15W2P4 R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R15W2P5 L.wav,Raorchestes tuberohumorous,0.9945,False
+C2R15W2P5 R.wav,Raorchestes tuberohumorous,0.9956,False
+C2R16W1P1L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R16W1P1R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R16W1P2L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R16W1P2R.wav,Raorchestes tuberohumorous,0.9966,False
+C2R16W1P3L.wav,Raorchestes tuberohumorous,0.9972,False
+C2R16W1P3R.wav,Raorchestes tuberohumorous,0.9989,False
+C2R16W1P4L.wav,Raorchestes tuberohumorous,0.9967,False
+C2R16W1P5L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R16W1P5R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R16W2P1L.wav,Raorchestes tuberohumorous,0.995,False
+C2R16W2P1R.wav,Raorchestes tuberohumorous,0.9939,False
+C2R16W2P2L.wav,Raorchestes tuberohumorous,0.9942,False
+C2R16W2P2R.wav,Raorchestes tuberohumorous,0.9939,False
+C2R16W2P3L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R16W2P3R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R16W2P4L.wav,Raorchestes tuberohumorous,0.999,False
+C2R16W2P4R.wav,Raorchestes tuberohumorous,0.9993,False
+C2R16W2P5L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R16W2P5R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R17W1P1L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R17W1P1R.wav,Raorchestes tuberohumorous,0.9974,False
+C2R17W1P2L.wav,Raorchestes tuberohumorous,0.9962,False
+C2R17W1P2R.wav,Raorchestes tuberohumorous,0.9965,False
+C2R17W1P3L.wav,Raorchestes tuberohumorous,0.9961,False
+C2R17W1P3R.wav,Raorchestes tuberohumorous,0.9956,False
+C2R17W1P4L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R17W1P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R17W1P5L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R17W2P1L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R17W2P1R.wav,Raorchestes tuberohumorous,0.9981,False
+C2R17W2P2L.wav,Raorchestes tuberohumorous,0.9968,False
+C2R17W2P2R.wav,Raorchestes tuberohumorous,0.9974,False
+C2R17W2P3L.wav,Raorchestes tuberohumorous,0.9989,False
+C2R17W2P3R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R17W2P4L.wav,Raorchestes tuberohumorous,0.997,False
+C2R17W2P4R.wav,Raorchestes tuberohumorous,0.9974,False
+C2R17W2P5L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R17W2P5R.wav,Raorchestes tuberohumorous,0.9979,False
+C2R18W1P1L.wav,Raorchestes tuberohumorous,0.9821,False
+C2R18W1P1R.wav,Raorchestes tuberohumorous,0.9974,False
+C2R18W1P2L.wav,Raorchestes tuberohumorous,0.9933,False
+C2R18W1P2R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R18W1P3L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R18W1P3R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R18W1P4L.wav,Raorchestes tuberohumorous,0.998,False
+C2R18W1P4R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R18W1P5L.wav,Raorchestes tuberohumorous,0.9961,False
+C2R18W1P5R.wav,Raorchestes tuberohumorous,0.9972,False
+C2R18W2P1L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R18W2P1R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R18W2P2L.wav,Raorchestes tuberohumorous,0.9948,False
+C2R18W2P2R.wav,Raorchestes tuberohumorous,0.9961,False
+C2R18W2P3L.wav,Raorchestes tuberohumorous,0.9948,False
+C2R18W2P3R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R18W2P4L.wav,Raorchestes tuberohumorous,0.9968,False
+C2R18W2P4R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R18W2P5L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R18W2P5R.wav,Raorchestes tuberohumorous,0.9972,False
+C2R19W1P1L.wav,Raorchestes tuberohumorous,0.996,False
+C2R19W1P1R.wav,Raorchestes tuberohumorous,0.9921,False
+C2R19W1P2L.wav,Raorchestes tuberohumorous,0.9967,False
+C2R19W1P2R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R19W1P3L.wav,Raorchestes tuberohumorous,0.9965,False
+C2R19W1P3R.wav,Raorchestes tuberohumorous,0.9902,False
+C2R19W1P4L.wav,Raorchestes tuberohumorous,0.9981,False
+C2R19W1P4R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R19W1P5L.wav,Raorchestes tuberohumorous,0.5757,True
+C2R19W1P5R.wav,Raorchestes tuberohumorous,0.8984,False
+C2R19W2P1L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R19W2P1R.wav,Raorchestes tuberohumorous,0.9975,False
+C2R19W2P2L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R19W2P2R.wav,Raorchestes tuberohumorous,0.9935,False
+C2R19W2P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R19W2P3R.wav,Raorchestes tuberohumorous,0.9981,False
+C2R19W2P4L.wav,Raorchestes tuberohumorous,0.9955,False
+C2R19W2P4R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R19W2P5L.wav,Raorchestes tuberohumorous,0.9905,False
+C2R19W2P5R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R1W1P1 L.wav,Raorchestes tuberohumorous,0.9835,False
+C2R1W1P1 R.wav,Raorchestes tuberohumorous,0.9896,False
+C2R1W1P2 L.wav,Raorchestes tuberohumorous,0.9769,False
+C2R1W1P2 R.wav,Raorchestes tuberohumorous,0.9781,False
+C2R1W1P3 L.wav,Raorchestes tuberohumorous,0.9896,False
+C2R1W1P3 R.wav,Raorchestes tuberohumorous,0.9859,False
+C2R1W1P4 L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R1W1P4 R.wav,Raorchestes tuberohumorous,0.9919,False
+C2R1W1P5 L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R1W1P5 R.wav,Raorchestes tuberohumorous,0.997,False
+C2R1W2P1 L.wav,Raorchestes tuberohumorous,0.9954,False
+C2R1W2P1 R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R1W2P2 L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R1W2P2 R.wav,Raorchestes tuberohumorous,0.9949,False
+C2R1W2P3 L.wav,Raorchestes tuberohumorous,0.9957,False
+C2R1W2P3 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R1W2P4 L.wav,Raorchestes tuberohumorous,0.9989,False
+C2R1W2P4 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R1W2P5 L.wav,Raorchestes tuberohumorous,0.998,False
+C2R20W1P1L.wav,Raorchestes tuberohumorous,0.9988,False
+C2R20W1P1R.wav,Raorchestes tuberohumorous,0.9987,False
+C2R20W1P2L.wav,Raorchestes tuberohumorous,0.9982,False
+C2R20W1P2R.wav,Raorchestes tuberohumorous,0.9989,False
+C2R20W1P3L.wav,Raorchestes tuberohumorous,0.999,False
+C2R20W1P3R.wav,Raorchestes tuberohumorous,0.999,False
+C2R20W1P4L.wav,Raorchestes tuberohumorous,0.9983,False
+C2R20W1P4R.wav,Raorchestes tuberohumorous,0.9981,False
+C2R20W1P5L.wav,Raorchestes tuberohumorous,0.9983,False
+C2R20W1P5R.wav,Raorchestes tuberohumorous,0.9952,False
+C2R20W2P1L.wav,Raorchestes tuberohumorous,0.9958,False
+C2R20W2P1R.wav,Raorchestes tuberohumorous,0.9982,False
+C2R20W2P2L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R20W2P2R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R20W2P3L.wav,Raorchestes tuberohumorous,0.9956,False
+C2R20W2P3R.wav,Raorchestes tuberohumorous,0.9929,False
+C2R20W2P4L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R20W2P4R.wav,Raorchestes tuberohumorous,0.9993,False
+C2R20W2P5L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R20W2P5R.wav,Raorchestes tuberohumorous,0.9992,False
+C2R21W1P1L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R21W1P1R.wav,Raorchestes tuberohumorous,0.9963,False
+C2R21W1P2L.wav,Raorchestes tuberohumorous,0.9967,False
+C2R21W1P2R.wav,Raorchestes tuberohumorous,0.997,False
+C2R21W1P3L.wav,Raorchestes tuberohumorous,0.9953,False
+C2R21W1P3R.wav,Raorchestes tuberohumorous,0.9954,False
+C2R21W1P4L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R21W1P4R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R21W1P5L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R21W1P5R.wav,Raorchestes tuberohumorous,0.999,False
+C2R21W2P1L.wav,Raorchestes tuberohumorous,0.9981,False
+C2R21W2P1R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R21W2P2L.wav,Raorchestes tuberohumorous,0.995,False
+C2R21W2P2R.wav,Raorchestes tuberohumorous,0.9955,False
+C2R21W2P3L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R21W2P4L.wav,Raorchestes tuberohumorous,0.9952,False
+C2R21W2P4R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R21W2P5L.wav,Raorchestes tuberohumorous,0.9981,False
+C2R21W2P5R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R22W1P1L.wav,Raorchestes tuberohumorous,0.9859,False
+C2R22W1P1R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R22W1P2L.wav,Raorchestes tuberohumorous,0.9976,False
+C2R22W1P2R.wav,Raorchestes tuberohumorous,0.998,False
+C2R22W1P3L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R22W1P3R.wav,Raorchestes tuberohumorous,0.998,False
+C2R22W1P4L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R22W1P4R.wav,Raorchestes tuberohumorous,0.9967,False
+C2R22W1P5L.wav,Raorchestes tuberohumorous,0.9964,False
+C2R22W1P5R.wav,Raorchestes tuberohumorous,0.9966,False
+C2R22W2P1L.wav,Raorchestes tuberohumorous,0.9967,False
+C2R22W2P1R.wav,Raorchestes tuberohumorous,0.9958,False
+C2R22W2P2L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R22W2P2R.wav,Raorchestes tuberohumorous,0.9936,False
+C2R22W2P3L.wav,Raorchestes tuberohumorous,0.9979,False
+C2R22W2P3R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R23W1P1 L.wav,Raorchestes tuberohumorous,0.9908,False
+C2R23W1P1 R.wav,Raorchestes tuberohumorous,0.9863,False
+C2R23W1P2 L.wav,Raorchestes tuberohumorous,0.9985,False
+C2R23W1P2 R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R23W1P3 L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R23W1P3 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R23W1P4 L.wav,Raorchestes tuberohumorous,0.9983,False
+C2R23W1P4 R.wav,Raorchestes tuberohumorous,0.9981,False
+C2R23W2P1 L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R23W2P1 R.wav,Raorchestes tuberohumorous,0.9968,False
+C2R23W2P2 L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R23W2P2 R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R23W2P3 L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R23W2P3 R.wav,Raorchestes tuberohumorous,0.996,False
+C2R23W2P4 L.wav,Raorchestes tuberohumorous,0.9976,False
+C2R23W2P4 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R23W2P5 L.wav,Raorchestes tuberohumorous,0.9958,False
+C2R23W2P5 R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R23W3P1 L.wav,Raorchestes tuberohumorous,0.998,False
+C2R23W3P1 R.wav,Raorchestes tuberohumorous,0.9948,False
+C2R23W3P2 L.wav,Raorchestes tuberohumorous,0.998,False
+C2R23W3P2 R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R23W3P3 L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R23W3P3 R.wav,Raorchestes tuberohumorous,0.997,False
+C2R23W3P4 L.wav,Raorchestes tuberohumorous,0.9948,False
+C2R23W3P4 R.wav,Raorchestes tuberohumorous,0.9979,False
+C2R23W3P5 L.wav,Raorchestes tuberohumorous,0.9943,False
+C2R23W3P5 R.wav,Raorchestes tuberohumorous,0.9952,False
+C2R24W1P1 L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R24W1P2 L.wav,Raorchestes tuberohumorous,0.9986,False
+C2R24W1P2 R.wav,Raorchestes tuberohumorous,0.9991,False
+C2R24W1P3 L.wav,Raorchestes tuberohumorous,0.9965,False
+C2R24W1P3 R.wav,Raorchestes tuberohumorous,0.9993,False
+C2R24W1P4 L.wav,Raorchestes tuberohumorous,0.9988,False
+C2R24W1P4 R.wav,Raorchestes tuberohumorous,0.9982,False
+C2R24W1P5 L.wav,Raorchestes tuberohumorous,0.9984,False
+C2R24W1P5 R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R24W2P1 L.wav,Raorchestes tuberohumorous,0.997,False
+C2R24W2P1 R.wav,Raorchestes tuberohumorous,0.9989,False
+C2R24W2P2 L.wav,Raorchestes tuberohumorous,0.9982,False
+C2R24W2P2 R.wav,Raorchestes tuberohumorous,0.9545,False
+C2R24W2P3 L.wav,Raorchestes tuberohumorous,0.9868,False
+C2R24W2P3 R.wav,Raorchestes tuberohumorous,0.9942,False
+C2R24W2P4 L.wav,Raorchestes tuberohumorous,0.9803,False
+C2R24W2P4 R.wav,Raorchestes tuberohumorous,0.9919,False
+C2R24W2P5 L.wav,Raorchestes tuberohumorous,0.9943,False
+C2R24W2P5 R.wav,Raorchestes tuberohumorous,0.9957,False
+C2R25W1P1 L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R25W1P1 R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R25W1P2 L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R25W1P2 R.wav,Raorchestes tuberohumorous,0.999,False
+C2R25W1P3 L.wav,Raorchestes tuberohumorous,0.9912,False
+C2R25W1P3 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R25W1P4 L.wav,Raorchestes tuberohumorous,0.999,False
+C2R25W1P4 R.wav,Raorchestes tuberohumorous,0.9985,False
+C2R25W1P5 L.wav,Raorchestes tuberohumorous,0.9937,False
+C2R25W1P5 R.wav,Raorchestes tuberohumorous,0.9875,False
+C2R25W2P1 L.wav,Raorchestes tuberohumorous,0.999,False
+C2R25W2P1 R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R25W2P2 L.wav,Raorchestes tuberohumorous,0.999,False
+C2R25W2P2 R.wav,Raorchestes tuberohumorous,0.9991,False
+C2R25W2P3 L.wav,Raorchestes tuberohumorous,0.9981,False
+C2R25W2P3 R.wav,Raorchestes tuberohumorous,0.998,False
+C2R25W2P4 L.wav,Raorchestes tuberohumorous,0.9954,False
+C2R25W2P4 R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R26W1P1L.wav,Raorchestes tuberohumorous,0.9889,False
+C2R26W1P1R.wav,Raorchestes tuberohumorous,0.9851,False
+C2R26W1P2L.wav,Raorchestes tuberohumorous,0.9944,False
+C2R26W1P2R.wav,Raorchestes tuberohumorous,0.9938,False
+C2R26W1P3L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R26W1P3R.wav,Raorchestes tuberohumorous,0.9979,False
+C2R26W1P4L.wav,Raorchestes tuberohumorous,0.9953,False
+C2R26W1P4R.wav,Raorchestes tuberohumorous,0.9779,False
+C2R26W1P5L.wav,Raorchestes tuberohumorous,0.9979,False
+C2R26W1P5R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R26W2P1L.wav,Raorchestes tuberohumorous,0.9934,False
+C2R26W2P1R.wav,Raorchestes tuberohumorous,0.9963,False
+C2R26W2P2L.wav,Raorchestes tuberohumorous,0.9969,False
+C2R26W2P2R.wav,Raorchestes tuberohumorous,0.9894,False
+C2R26W2P3L.wav,Raorchestes tuberohumorous,0.9957,False
+C2R26W2P3R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R26W2P4L.wav,Raorchestes tuberohumorous,0.9963,False
+C2R26W2P4R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R2W1P1 L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R2W1P1 R.wav,Raorchestes tuberohumorous,0.9987,False
+C2R2W1P2 L.wav,Raorchestes tuberohumorous,0.996,False
+C2R2W1P2 R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R2W1P3 L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R2W1P3 R.wav,Raorchestes tuberohumorous,0.9903,False
+C2R2W1P4 L.wav,Raorchestes tuberohumorous,0.9921,False
+C2R2W1P4 R.wav,Raorchestes tuberohumorous,0.9779,False
+C2R2W1P5 L.wav,Raorchestes tuberohumorous,0.9982,False
+C2R2W1P5 R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R2W2P1 L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R2W2P1 R.wav,Raorchestes tuberohumorous,0.9984,False
+C2R2W2P2 L.wav,Raorchestes tuberohumorous,0.9953,False
+C2R2W2P2 R.wav,Raorchestes tuberohumorous,0.9962,False
+C2R2W2P3 L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R2W2P3 R.wav,Raorchestes tuberohumorous,0.9954,False
+C2R2W2P4 L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R2W2P4 R.wav,Raorchestes tuberohumorous,0.9947,False
+C2R2W2P5 L.wav,Raorchestes tuberohumorous,0.9953,False
+C2R2W2P5 R.wav,Raorchestes tuberohumorous,0.9947,False
+C2R3W1P1L.wav,Raorchestes tuberohumorous,0.9983,False
+C2R3W1P1R.wav,Raorchestes tuberohumorous,0.997,False
+C2R3W1P2L.wav,Raorchestes tuberohumorous,0.9973,False
+C2R3W1P2R.wav,Raorchestes tuberohumorous,0.9973,False
+C2R3W1P3L.wav,Raorchestes tuberohumorous,0.9982,False
+C2R3W1P3R.wav,Raorchestes tuberohumorous,0.9946,False
+C2R3W1P4L.wav,Raorchestes tuberohumorous,0.9979,False
+C2R3W1P4R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R3W1P5L.wav,Raorchestes tuberohumorous,0.9963,False
+C2R3W1P5R.wav,Raorchestes tuberohumorous,0.9936,False
+C2R3W2P1L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R3W2P1R.wav,Raorchestes tuberohumorous,0.9911,False
+C2R3W2P2L.wav,Raorchestes tuberohumorous,0.9976,False
+C2R3W2P2R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R3W2P3L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R3W2P3R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R3W2P4L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R3W2P4R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R3W2P5L.wav,Raorchestes tuberohumorous,0.9981,False
+C2R3W2P5R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R4W1P1L.wav,Raorchestes tuberohumorous,0.9949,False
+C2R4W1P1R.wav,Raorchestes tuberohumorous,0.9968,False
+C2R4W1P2L.wav,Raorchestes tuberohumorous,0.9905,False
+C2R4W1P2R.wav,Raorchestes tuberohumorous,0.9836,False
+C2R4W1P3L.wav,Raorchestes tuberohumorous,0.967,False
+C2R4W1P3R.wav,Raorchestes tuberohumorous,0.9968,False
+C2R4W1P4L.wav,Raorchestes tuberohumorous,0.9955,False
+C2R4W1P4R.wav,Raorchestes tuberohumorous,0.9966,False
+C2R4W1P5L.wav,Raorchestes tuberohumorous,0.9941,False
+C2R4W1P5R.wav,Raorchestes tuberohumorous,0.9983,False
+C2R4W2P1L.wav,Raorchestes tuberohumorous,0.9962,False
+C2R4W2P1R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R4W2P2L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R4W2P2R.wav,Raorchestes tuberohumorous,0.9973,False
+C2R4W2P3L.wav,Raorchestes tuberohumorous,0.9956,False
+C2R4W2P3R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R4W2P4L.wav,Raorchestes tuberohumorous,0.9947,False
+C2R4W2P4R.wav,Raorchestes tuberohumorous,0.996,False
+C2R4W2P5L.wav,Raorchestes tuberohumorous,0.9938,False
+C2R4W2P5R.wav,Raorchestes tuberohumorous,0.9971,False
+C2R4W3P1L.wav,Raorchestes tuberohumorous,0.9955,False
+C2R4W3P1R.wav,Raorchestes tuberohumorous,0.995,False
+C2R4W3P2L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R4W3P2R.wav,Raorchestes tuberohumorous,0.9976,False
+C2R5W1P1L.wav,Raorchestes tuberohumorous,0.9946,False
+C2R5W1P1R.wav,Raorchestes tuberohumorous,0.994,False
+C2R5W1P2L.wav,Raorchestes tuberohumorous,0.9916,False
+C2R5W1P2R.wav,Raorchestes tuberohumorous,0.9914,False
+C2R5W1P3L.wav,Raorchestes tuberohumorous,0.9967,False
+C2R5W1P3R.wav,Raorchestes tuberohumorous,0.9967,False
+C2R5W1P4L.wav,Raorchestes tuberohumorous,0.9976,False
+C2R5W1P4R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R5W2P1L.wav,Raorchestes tuberohumorous,0.9949,False
+C2R5W2P1R.wav,Raorchestes tuberohumorous,0.9949,False
+C2R5W2P2L.wav,Raorchestes tuberohumorous,0.9926,False
+C2R5W2P2R.wav,Raorchestes tuberohumorous,0.9952,False
+C2R5W2P3L.wav,Raorchestes tuberohumorous,0.9964,False
+C2R5W2P3R.wav,Raorchestes tuberohumorous,0.9974,False
+C2R6W1P1 L.wav,Raorchestes tuberohumorous,0.9977,False
+C2R6W1P1 R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R6W1P2 L.wav,Raorchestes tuberohumorous,0.9962,False
+C2R6W1P2 R.wav,Raorchestes tuberohumorous,0.9964,False
+C2R6W1P3 L.wav,Raorchestes tuberohumorous,0.9974,False
+C2R6W1P3 R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R6W1P4 L.wav,Raorchestes tuberohumorous,0.9909,False
+C2R6W1P4 R.wav,Raorchestes tuberohumorous,0.9977,False
+C2R6W1P5 L.wav,Raorchestes tuberohumorous,0.9843,False
+C2R6W1P5 R.wav,Raorchestes tuberohumorous,0.9968,False
+C2R6W2P1 L.wav,Raorchestes tuberohumorous,0.9741,False
+C2R6W2P1 R.wav,Raorchestes tuberohumorous,0.9922,False
+C2R6W2P2 L.wav,Raorchestes tuberohumorous,0.9811,False
+C2R6W2P2 R.wav,Raorchestes tuberohumorous,0.9965,False
+C2R6W2P3 L.wav,Raorchestes tuberohumorous,0.9861,False
+C2R6W2P3 R.wav,Raorchestes tuberohumorous,0.9597,False
+C2R6W2P4 L.wav,Raorchestes tuberohumorous,0.9695,False
+C2R6W2P4 R.wav,Raorchestes tuberohumorous,0.9969,False
+C2R6W2P5 L.wav,Raorchestes tuberohumorous,0.9864,False
+C2R6W2P5 R.wav,Raorchestes tuberohumorous,0.9902,False
+C2R7W1P1 L.wav,Raorchestes tuberohumorous,0.9898,False
+C2R7W1P1 R.wav,Raorchestes tuberohumorous,0.9965,False
+C2R7W1P2 L.wav,Raorchestes tuberohumorous,0.9866,False
+C2R7W1P2 R.wav,Raorchestes tuberohumorous,0.9911,False
+C2R7W1P3 L.wav,Raorchestes tuberohumorous,0.9968,False
+C2R7W1P3 R.wav,Raorchestes tuberohumorous,0.9959,False
+C2R7W1P4 L.wav,Raorchestes tuberohumorous,0.9961,False
+C2R7W1P4 R.wav,Raorchestes tuberohumorous,0.9978,False
+C2R7W1P5 L.wav,Raorchestes tuberohumorous,0.9978,False
+C2R7W1P5 R.wav,Raorchestes tuberohumorous,0.9859,False
+C2R7W2P1 L.wav,Raorchestes tuberohumorous,0.9927,False
+C2R7W2P1 R.wav,Raorchestes tuberohumorous,0.9956,False
+C2R7W2P2 L.wav,Raorchestes tuberohumorous,0.9939,False
+C2R7W2P2 R.wav,Raorchestes tuberohumorous,0.9923,False
+C2R7W2P3 L.wav,Raorchestes tuberohumorous,0.997,False
+C2R7W2P4 L.wav,Raorchestes tuberohumorous,0.9975,False
+C2R7W2P4 R.wav,Raorchestes tuberohumorous,0.9988,False
+C2R7W2P5 L.wav,Raorchestes tuberohumorous,0.9986,False
+C2R7W2P5 R.wav,Raorchestes tuberohumorous,0.9927,False
+C2R8W1P1L.wav,Raorchestes tuberohumorous,0.9949,False
+C2R8W1P1R.wav,Raorchestes tuberohumorous,0.9958,False
+C2R8W1P3L.wav,Raorchestes tuberohumorous,0.9971,False
+C2R8W1P3R.wav,Raorchestes tuberohumorous,0.9965,False
+C2R8W1P4L.wav,Raorchestes tuberohumorous,0.9965,False
+C2R8W1P4R.wav,Raorchestes tuberohumorous,0.9979,False
+C2R8W1P5L.wav,Raorchestes tuberohumorous,0.9972,False
+C2R8W1P5R.wav,Raorchestes tuberohumorous,0.9986,False
+C2R8W1P6L.wav,Raorchestes tuberohumorous,0.9966,False
+C2R8W1P6R.wav,Raorchestes tuberohumorous,0.9935,False
+C2R9W1P1L.wav,Raorchestes tuberohumorous,0.9931,False
+C2R9W1P1R.wav,Raorchestes tuberohumorous,0.9954,False
+C2R9W1P2L.wav,Raorchestes tuberohumorous,0.9927,False
+C2R9W1P2R.wav,Raorchestes tuberohumorous,0.9965,False
+C2R9W1P3L.wav,Raorchestes tuberohumorous,0.9909,False
+C2R9W1P3R.wav,Raorchestes tuberohumorous,0.9948,False
+C2R9W1P4L.wav,Raorchestes tuberohumorous,0.9884,False
+C2R9W1P4R.wav,Raorchestes tuberohumorous,0.994,False
+C2R9W1P5L.wav,Raorchestes tuberohumorous,0.9887,False
+C2R9W1P5R.wav,Raorchestes tuberohumorous,0.993,False
+C2R9W2P1L.wav,Raorchestes tuberohumorous,0.9338,False
+C2R9W2P1R.wav,Raorchestes tuberohumorous,0.978,False
+C2R9W2P2L.wav,Raorchestes tuberohumorous,0.9785,False
+C2R9W2P2R.wav,Raorchestes tuberohumorous,0.9855,False
+C2R9W2P3L.wav,Raorchestes tuberohumorous,0.9979,False
+C2R9W2P3R.wav,Raorchestes tuberohumorous,0.9987,False
+C2R9W2P4L.wav,Raorchestes tuberohumorous,0.9968,False
+C2R9W2P4R.wav,Raorchestes tuberohumorous,0.9989,False
+C2R9W2P5L.wav,Raorchestes tuberohumorous,0.9964,False
+C2R9W2P5R.wav,Raorchestes tuberohumorous,0.9969,False
+C3R10W1P1L.wav,Raorchestes tuberohumorous,0.9985,False
+C3R10W1P1R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R10W1P2L.wav,Raorchestes tuberohumorous,0.996,False
+C3R10W1P2R.wav,Raorchestes tuberohumorous,0.9968,False
+C3R10W1P3L.wav,Raorchestes tuberohumorous,0.9954,False
+C3R10W1P3R.wav,Raorchestes tuberohumorous,0.9938,False
+C3R10W1P4L.wav,Raorchestes tuberohumorous,0.9957,False
+C3R10W1P4R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R10W1P5L.wav,Raorchestes tuberohumorous,0.9961,False
+C3R10W1P5R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R10W2P1L.wav,Raorchestes tuberohumorous,0.9983,False
+C3R10W2P1R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R10W2P2L.wav,Raorchestes tuberohumorous,0.9985,False
+C3R10W2P2R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R10W2P3L.wav,Raorchestes tuberohumorous,0.9975,False
+C3R10W2P3R.wav,Raorchestes tuberohumorous,0.998,False
+C3R10W2P4L.wav,Raorchestes tuberohumorous,0.9955,False
+C3R10W2P4R.wav,Raorchestes tuberohumorous,0.9959,False
+C3R10W2P5L.wav,Raorchestes tuberohumorous,0.9974,False
+C3R10W2P5R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R11W1P1L.wav,Raorchestes tuberohumorous,0.9983,False
+C3R11W1P1R.wav,Raorchestes tuberohumorous,0.9985,False
+C3R11W1P2L.wav,Raorchestes tuberohumorous,0.9986,False
+C3R11W1P2R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R11W1P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R11W1P3R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R11W1P4L.wav,Raorchestes tuberohumorous,0.995,False
+C3R11W1P4R.wav,Raorchestes tuberohumorous,0.998,False
+C3R11W1P5L.wav,Raorchestes tuberohumorous,0.9762,False
+C3R11W1P5R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R11W2P1L.wav,Raorchestes tuberohumorous,0.9742,False
+C3R11W2P1R.wav,Raorchestes tuberohumorous,0.9967,False
+C3R11W2P2L.wav,Raorchestes tuberohumorous,0.9944,False
+C3R11W2P2R.wav,Raorchestes tuberohumorous,0.9987,False
+C3R11W2P3L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R11W2P3R.wav,Raorchestes tuberohumorous,0.9985,False
+C3R11W2P4L.wav,Raorchestes tuberohumorous,0.9991,False
+C3R11W2P4R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R11W2P5L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R11W2P5R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R12W1P1 L.wav,Raorchestes tuberohumorous,0.9905,False
+C3R12W1P1 R.wav,Raorchestes tuberohumorous,0.988,False
+C3R12W1P2 L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R12W1P2 R.wav,Raorchestes tuberohumorous,0.9915,False
+C3R12W1P3 L.wav,Raorchestes tuberohumorous,0.996,False
+C3R12W1P3 R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R12W1P4 L.wav,Raorchestes tuberohumorous,0.985,False
+C3R12W1P4 R.wav,Raorchestes tuberohumorous,0.9492,False
+C3R12W1P5 L.wav,Raorchestes tuberohumorous,0.9937,False
+C3R12W1P5 R.wav,Raorchestes tuberohumorous,0.9948,False
+C3R12W2P1 L.wav,Raorchestes tuberohumorous,0.9955,False
+C3R12W2P1 R.wav,Raorchestes tuberohumorous,0.9968,False
+C3R12W2P2 L..wav,Raorchestes tuberohumorous,0.9962,False
+C3R12W2P2 R.wav,Raorchestes tuberohumorous,0.9944,False
+C3R12W2P3 L..wav,Raorchestes tuberohumorous,0.9954,False
+C3R12W2P3 R.wav,Raorchestes tuberohumorous,0.9963,False
+C3R12W2P4 L..wav,Raorchestes tuberohumorous,0.9942,False
+C3R12W2P4 R.wav,Raorchestes tuberohumorous,0.9884,False
+C3R12W2P5 L..wav,Raorchestes tuberohumorous,0.9884,False
+C3R12W2P5 R.wav,Raorchestes tuberohumorous,0.9921,False
+C3R13W1P1 L.wav,Raorchestes tuberohumorous,0.9894,False
+C3R13W1P1 R.wav,Raorchestes tuberohumorous,0.9965,False
+C3R13W1P2 L.wav,Raorchestes tuberohumorous,0.9958,False
+C3R13W1P2 R.wav,Raorchestes tuberohumorous,0.9978,False
+C3R13W1P3 L.wav,Raorchestes tuberohumorous,0.996,False
+C3R13W1P3 R.wav,Raorchestes tuberohumorous,0.9951,False
+C3R13W1P4 L.wav,Raorchestes tuberohumorous,0.9969,False
+C3R13W1P4 R.wav,Raorchestes tuberohumorous,0.9949,False
+C3R13W1P5 L.wav,Raorchestes tuberohumorous,0.9959,False
+C3R13W1P5 R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R13W2P1 L.wav,Raorchestes tuberohumorous,0.9908,False
+C3R13W2P1 R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R13W2P2 L.wav,Raorchestes tuberohumorous,0.9975,False
+C3R13W2P2 R.wav,Raorchestes tuberohumorous,0.9978,False
+C3R13W2P3 L.wav,Raorchestes tuberohumorous,0.9971,False
+C3R13W2P3 R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R13W2P4 L.wav,Raorchestes tuberohumorous,0.9951,False
+C3R13W2P4 R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R13W2P5 L.wav,Raorchestes tuberohumorous,0.6708,True
+C3R13W2P5 R.wav,Raorchestes tuberohumorous,0.9852,False
+C3R14W1P1 L.wav,Raorchestes tuberohumorous,0.9926,False
+C3R14W1P1 R.wav,Raorchestes tuberohumorous,0.9956,False
+C3R14W1P2 L.wav,Raorchestes tuberohumorous,0.9972,False
+C3R14W1P2 R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R14W1P3 L.wav,Raorchestes tuberohumorous,0.9917,False
+C3R14W1P3 R.wav,Raorchestes tuberohumorous,0.9827,False
+C3R14W1P4 L.wav,Raorchestes tuberohumorous,0.9983,False
+C3R14W1P4 R.wav,Raorchestes tuberohumorous,0.9945,False
+C3R14W1P5 L.wav,Raorchestes tuberohumorous,0.9868,False
+C3R14W1P5 R.wav,Raorchestes tuberohumorous,0.9752,False
+C3R14W2P1 L.wav,Raorchestes tuberohumorous,0.9964,False
+C3R14W2P1 R.wav,Raorchestes tuberohumorous,0.9904,False
+C3R14W2P2 L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R14W2P2 R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R14W2P3 L.wav,Raorchestes tuberohumorous,0.9964,False
+C3R14W2P3 R.wav,Raorchestes tuberohumorous,0.9909,False
+C3R14W2P4 L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R14W2P4 R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R16W2P1L.wav,Raorchestes tuberohumorous,0.9927,False
+C3R16W2P1R.wav,Raorchestes tuberohumorous,0.9897,False
+C3R16W2P2L.wav,Raorchestes tuberohumorous,0.9869,False
+C3R16W2P2R.wav,Raorchestes tuberohumorous,0.9937,False
+C3R16W2P3L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R16W2P3R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R16W2P4L.wav,Raorchestes tuberohumorous,0.999,False
+C3R16W2P4R.wav,Raorchestes tuberohumorous,0.9948,False
+C3R16W2P5L.wav,Raorchestes tuberohumorous,0.9966,False
+C3R16W2P5R.wav,Raorchestes tuberohumorous,0.9902,False
+C3R17W1P1L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R17W1P1R.wav,Raorchestes tuberohumorous,0.9971,False
+C3R17W1P2L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R17W1P2R.wav,Raorchestes tuberohumorous,0.9914,False
+C3R17W1P3L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R17W1P3R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R17W1P4L.wav,Raorchestes tuberohumorous,0.9816,False
+C3R17W1P4R.wav,Raorchestes tuberohumorous,0.9983,False
+C3R17W1P5L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R17W1P5R.wav,Raorchestes tuberohumorous,0.9987,False
+C3R17W2P1L.wav,Raorchestes tuberohumorous,0.9963,False
+C3R17W2P1R.wav,Raorchestes tuberohumorous,0.9974,False
+C3R17W2P2L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R17W2P2R.wav,Raorchestes tuberohumorous,0.998,False
+C3R17W2P3L.wav,Raorchestes tuberohumorous,0.9601,False
+C3R17W2P3R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R17W2P4L.wav,Raorchestes tuberohumorous,0.9416,False
+C3R17W2P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C3R17W2P5L.wav,Raorchestes tuberohumorous,0.988,False
+C3R17W2P5R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R18W1P1L.wav,Raorchestes tuberohumorous,0.9976,False
+C3R18W1P1R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R18W1P2L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R18W1P2R.wav,Raorchestes tuberohumorous,0.9974,False
+C3R18W1P3L.wav,Raorchestes tuberohumorous,0.9982,False
+C3R18W1P3R.wav,Raorchestes tuberohumorous,0.9938,False
+C3R18W1P4L.wav,Raorchestes tuberohumorous,0.9983,False
+C3R18W1P4R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R18W1P5L.wav,Raorchestes tuberohumorous,0.994,False
+C3R18W1P5R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R18W2P1L.wav,Raorchestes tuberohumorous,0.9989,False
+C3R18W2P1R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R18W2P2L.wav,Raorchestes tuberohumorous,0.9983,False
+C3R18W2P2R.wav,Raorchestes tuberohumorous,0.9964,False
+C3R18W2P3L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R18W2P3R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R18W2P4L.wav,Raorchestes tuberohumorous,0.9984,False
+C3R18W2P4R.wav,Raorchestes tuberohumorous,0.9974,False
+C3R18W2P5L.wav,Raorchestes tuberohumorous,0.9987,False
+C3R18W2P5R.wav,Raorchestes tuberohumorous,0.9986,False
+C3R19W1P1L.wav,Raorchestes tuberohumorous,0.999,False
+C3R19W1P1R.wav,Raorchestes tuberohumorous,0.9948,False
+C3R19W1P2L.wav,Raorchestes tuberohumorous,0.9987,False
+C3R19W1P2R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R19W1P3L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R19W1P3R.wav,Raorchestes tuberohumorous,0.9985,False
+C3R19W1P4L.wav,Raorchestes tuberohumorous,0.9972,False
+C3R19W1P4R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R19W1P5L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R19W2P1L.wav,Raorchestes tuberohumorous,0.9681,False
+C3R19W2P1R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R19W2P2L.wav,Raorchestes tuberohumorous,0.9874,False
+C3R19W2P2R.wav,Raorchestes tuberohumorous,0.9965,False
+C3R19W2P3L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R19W2P3R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R19W2P4L.wav,Raorchestes tuberohumorous,0.5307,True
+C3R19W2P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C3R19W2P5L.wav,Raorchestes tuberohumorous,0.9851,False
+C3R19W2P5R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R1W1P1 L.wav,Raorchestes tuberohumorous,0.9931,False
+C3R1W1P1 R.wav,Raorchestes tuberohumorous,0.9801,False
+C3R1W1P2 L.wav,Raorchestes tuberohumorous,0.9948,False
+C3R1W1P2 R.wav,Raorchestes tuberohumorous,0.9856,False
+C3R1W1P3 L.wav,Raorchestes tuberohumorous,0.9928,False
+C3R1W1P3 R.wav,Raorchestes tuberohumorous,0.9955,False
+C3R1W1P4 L.wav,Raorchestes tuberohumorous,0.9956,False
+C3R1W1P4 R.wav,Raorchestes tuberohumorous,0.9944,False
+C3R1W1P5 L.wav,Raorchestes tuberohumorous,0.9969,False
+C3R1W1P5 R.wav,Raorchestes tuberohumorous,0.9969,False
+C3R1W2P1 L.wav,Raorchestes tuberohumorous,0.998,False
+C3R1W2P1 R.wav,Raorchestes tuberohumorous,0.9971,False
+C3R1W2P2 L.wav,Raorchestes tuberohumorous,0.996,False
+C3R1W2P2 R.wav,Raorchestes tuberohumorous,0.999,False
+C3R1W2P3 L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R1W2P3 R.wav,Raorchestes tuberohumorous,0.997,False
+C3R1W2P4 L.wav,Raorchestes tuberohumorous,0.9907,False
+C3R1W2P4 R.wav,Raorchestes tuberohumorous,0.9914,False
+C3R1W2P5 L.wav,Raorchestes tuberohumorous,0.9986,False
+C3R1W2P5 R.wav,Raorchestes tuberohumorous,0.998,False
+C3R20W1P1L.wav,Raorchestes tuberohumorous,0.9852,False
+C3R20W1P1R.wav,Raorchestes tuberohumorous,0.999,False
+C3R20W1P2L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R20W1P2R.wav,Raorchestes tuberohumorous,0.9993,False
+C3R20W1P3L.wav,Raorchestes tuberohumorous,0.9939,False
+C3R20W1P3R.wav,Raorchestes tuberohumorous,0.9986,False
+C3R20W1P4L.wav,Raorchestes tuberohumorous,0.9966,False
+C3R20W1P5L.wav,Raorchestes tuberohumorous,0.6865,True
+C3R20W1P5R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R20W2P1L.wav,Raorchestes tuberohumorous,0.9929,False
+C3R20W2P1R.wav,Raorchestes tuberohumorous,0.9952,False
+C3R20W2P2L.wav,Raorchestes tuberohumorous,0.9956,False
+C3R20W2P2R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R20W2P3L.wav,Raorchestes tuberohumorous,0.9987,False
+C3R20W2P3R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R20W2P4L.wav,Raorchestes tuberohumorous,0.9975,False
+C3R20W2P4R.wav,Raorchestes tuberohumorous,0.9968,False
+C3R20W2P5L.wav,Raorchestes tuberohumorous,0.999,False
+C3R20W2P5R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R21W1P1 L.wav,Raorchestes tuberohumorous,0.9958,False
+C3R21W1P1 R.wav,Raorchestes tuberohumorous,0.9964,False
+C3R21W1P2 L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R21W1P2 R..wav,Raorchestes tuberohumorous,0.997,False
+C3R21W1P3 L.wav,Raorchestes tuberohumorous,0.994,False
+C3R21W1P3 R..wav,Raorchestes tuberohumorous,0.9948,False
+C3R21W1P4 L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R21W1P4 R..wav,Raorchestes tuberohumorous,0.9968,False
+C3R21W1P5 L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R21W1P5 R..wav,Raorchestes tuberohumorous,0.9986,False
+C3R21W2P1 L.wav,Raorchestes tuberohumorous,0.9967,False
+C3R21W2P1 R..wav,Raorchestes tuberohumorous,0.9988,False
+C3R21W2P2 L.wav,Raorchestes tuberohumorous,0.9975,False
+C3R21W2P2 R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R21W2P3 L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R21W2P3 R.wav,Raorchestes tuberohumorous,0.9976,False
+C3R21W2P4 L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R21W2P4 R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R21W2P5 L.wav,Raorchestes tuberohumorous,0.9963,False
+C3R21W2P5 R.wav,Raorchestes tuberohumorous,0.998,False
+C3R22W1P1L.wav,Raorchestes tuberohumorous,0.9927,False
+C3R22W1P1R.wav,Raorchestes tuberohumorous,0.9924,False
+C3R22W1P2L.wav,Raorchestes tuberohumorous,0.9985,False
+C3R22W1P2R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R22W1P3L.wav,Raorchestes tuberohumorous,0.9979,False
+C3R22W1P3R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R22W1P4L.wav,Raorchestes tuberohumorous,0.9988,False
+C3R22W1P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C3R22W1P5L.wav,Raorchestes tuberohumorous,0.9904,False
+C3R22W1P5R.wav,Raorchestes tuberohumorous,0.9919,False
+C3R22W2P1L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R22W2P1R.wav,Raorchestes tuberohumorous,0.9987,False
+C3R22W2P2L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R22W2P2R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R22W2P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R22W2P3R.wav,Raorchestes tuberohumorous,0.9983,False
+C3R23W1P1L.wav,Raorchestes tuberohumorous,0.9839,False
+C3R23W1P1R.wav,Raorchestes tuberohumorous,0.9903,False
+C3R23W1P2L.wav,Raorchestes tuberohumorous,0.9914,False
+C3R23W1P2R.wav,Raorchestes tuberohumorous,0.9951,False
+C3R23W1P3L.wav,Raorchestes tuberohumorous,0.9948,False
+C3R23W1P3R.wav,Raorchestes tuberohumorous,0.9953,False
+C3R23W1P4L.wav,Raorchestes tuberohumorous,0.9974,False
+C3R23W1P4R.wav,Raorchestes tuberohumorous,0.999,False
+C3R23W2P1L.wav,Raorchestes tuberohumorous,0.9959,False
+C3R23W2P1R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R23W2P2L.wav,Raorchestes tuberohumorous,0.9974,False
+C3R23W2P2R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R23W2P3L.wav,Raorchestes tuberohumorous,0.9976,False
+C3R23W2P3R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R23W2P4L.wav,Raorchestes tuberohumorous,0.9959,False
+C3R23W2P4R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R23W2P5L.wav,Raorchestes tuberohumorous,0.9956,False
+C3R23W2P5R.wav,Raorchestes tuberohumorous,0.9982,False
+C3R23W3P1L.wav,Raorchestes tuberohumorous,0.9987,False
+C3R23W3P1R.wav,Raorchestes tuberohumorous,0.996,False
+C3R23W3P2L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R23W3P2R.wav,Raorchestes tuberohumorous,0.9992,False
+C3R23W3P3L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R23W3P3R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R23W3P4L.wav,Raorchestes tuberohumorous,0.9985,False
+C3R23W3P4R.wav,Raorchestes tuberohumorous,0.9954,False
+C3R23W3P5L.wav,Raorchestes tuberohumorous,0.9985,False
+C3R23W3P5R.wav,Raorchestes tuberohumorous,0.9978,False
+C3R2W1P1 L.wav,Raorchestes tuberohumorous,0.9984,False
+C3R2W1P1 R.wav,Raorchestes tuberohumorous,0.9987,False
+C3R2W1P2 L.wav,Raorchestes tuberohumorous,0.9963,False
+C3R2W1P2 R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R2W1P3 L.wav,Raorchestes tuberohumorous,0.9935,False
+C3R2W1P3 R.wav,Raorchestes tuberohumorous,0.995,False
+C3R2W1P4 L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R2W1P4 R.wav,Raorchestes tuberohumorous,0.9965,False
+C3R2W1P5 L.wav,Raorchestes tuberohumorous,0.998,False
+C3R2W1P5 R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R2W2P1 L.wav,Raorchestes tuberohumorous,0.9982,False
+C3R2W2P1 R.wav,Raorchestes tuberohumorous,0.9974,False
+C3R2W2P2 L.wav,Raorchestes tuberohumorous,0.993,False
+C3R2W2P2 R.wav,Raorchestes tuberohumorous,0.9945,False
+C3R2W2P3 L.wav,Raorchestes tuberohumorous,0.9976,False
+C3R2W2P3 R.wav,Raorchestes tuberohumorous,0.9977,False
+C3R2W2P4 L.wav,Raorchestes tuberohumorous,0.9949,False
+C3R2W2P4 R.wav,Raorchestes tuberohumorous,0.9963,False
+C3R2W2P5 L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R2W2P5 R.wav,Raorchestes tuberohumorous,0.9943,False
+C3R3W1P1L.wav,Raorchestes tuberohumorous,0.9975,False
+C3R3W1P1R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R3W1P2L.wav,Raorchestes tuberohumorous,0.9957,False
+C3R3W1P2R.wav,Raorchestes tuberohumorous,0.9968,False
+C3R3W1P3L.wav,Raorchestes tuberohumorous,0.9986,False
+C3R3W1P3R.wav,Raorchestes tuberohumorous,0.9968,False
+C3R3W1P4L.wav,Raorchestes tuberohumorous,0.9978,False
+C3R3W1P4R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R3W1P5L.wav,Raorchestes tuberohumorous,0.9986,False
+C3R3W1P5R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R3W2P1L.wav,Raorchestes tuberohumorous,0.9946,False
+C3R3W2P1R.wav,Raorchestes tuberohumorous,0.9924,False
+C3R3W2P2L.wav,Raorchestes tuberohumorous,0.998,False
+C3R3W2P2R.wav,Raorchestes tuberohumorous,0.9985,False
+C3R3W2P3L.wav,Raorchestes tuberohumorous,0.9948,False
+C3R3W2P3R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R3W2P4L.wav,Raorchestes tuberohumorous,0.9976,False
+C3R3W2P4R.wav,Raorchestes tuberohumorous,0.9984,False
+C3R3W2P5L.wav,Raorchestes tuberohumorous,0.9935,False
+C3R3W2P5R.wav,Raorchestes tuberohumorous,0.9973,False
+C3R4W1P1L.wav,Raorchestes tuberohumorous,0.9942,False
+C3R4W1P1R.wav,Raorchestes tuberohumorous,0.9949,False
+C3R4W1P2L.wav,Raorchestes tuberohumorous,0.9957,False
+C3R4W1P2R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R4W1P3L.wav,Raorchestes tuberohumorous,0.9951,False
+C3R4W1P3R.wav,Raorchestes tuberohumorous,0.9976,False
+C3R4W1P4L.wav,Raorchestes tuberohumorous,0.9827,False
+C3R4W1P4R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R4W1P5L.wav,Raorchestes tuberohumorous,0.9962,False
+C3R4W1P5R.wav,Raorchestes tuberohumorous,0.997,False
+C3R4W2P1L.wav,Raorchestes tuberohumorous,0.9945,False
+C3R4W2P1R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R4W2P2L.wav,Raorchestes tuberohumorous,0.9961,False
+C3R4W2P2R.wav,Raorchestes tuberohumorous,0.9967,False
+C3R4W2P3L.wav,Raorchestes tuberohumorous,0.9943,False
+C3R4W2P3R.wav,Raorchestes tuberohumorous,0.9958,False
+C3R4W2P4L.wav,Raorchestes tuberohumorous,0.9897,False
+C3R4W2P4R.wav,Raorchestes tuberohumorous,0.9897,False
+C3R4W2P5L.wav,Raorchestes tuberohumorous,0.9926,False
+C3R4W2P5R.wav,Raorchestes tuberohumorous,0.995,False
+C3R5W1P1L.wav,Raorchestes tuberohumorous,0.9955,False
+C3R5W1P1R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R5W1P2L.wav,Raorchestes tuberohumorous,0.9961,False
+C3R5W1P2R.wav,Raorchestes tuberohumorous,0.9939,False
+C3R5W1P3L.wav,Raorchestes tuberohumorous,0.9905,False
+C3R5W1P3R.wav,Raorchestes tuberohumorous,0.9979,False
+C3R5W1P4L.wav,Raorchestes tuberohumorous,0.996,False
+C3R5W1P4R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R5W2P1L.wav,Raorchestes tuberohumorous,0.997,False
+C3R5W2P1R.wav,Raorchestes tuberohumorous,0.9958,False
+C3R5W2P2L.wav,Raorchestes tuberohumorous,0.9971,False
+C3R5W2P2R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R5W2P3L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R5W2P3R.wav,Raorchestes tuberohumorous,0.9492,False
+C3R6W1P1 L.wav,Raorchestes tuberohumorous,0.9982,False
+C3R6W1P1 R.wav,Raorchestes tuberohumorous,0.9989,False
+C3R6W1P2 L.wav,Raorchestes tuberohumorous,0.9952,False
+C3R6W1P2 R.wav,Raorchestes tuberohumorous,0.9936,False
+C3R6W1P3 L.wav,Raorchestes tuberohumorous,0.9945,False
+C3R6W1P3 R.wav,Raorchestes tuberohumorous,0.9957,False
+C3R6W1P4 L.wav,Raorchestes tuberohumorous,0.997,False
+C3R6W1P4 R.wav,Raorchestes tuberohumorous,0.9957,False
+C3R6W1P5 L.wav,Raorchestes tuberohumorous,0.9674,False
+C3R6W1P5 R.wav,Raorchestes tuberohumorous,0.9924,False
+C3R6W2P1 L.wav,Raorchestes tuberohumorous,0.9982,False
+C3R6W2P1 R.wav,Raorchestes tuberohumorous,0.9972,False
+C3R6W2P2 L.wav,Raorchestes tuberohumorous,0.9977,False
+C3R6W2P2 R.wav,Raorchestes tuberohumorous,0.999,False
+C3R6W2P3 L.wav,Raorchestes tuberohumorous,0.9982,False
+C3R6W2P3 R.wav,Raorchestes tuberohumorous,0.9983,False
+C3R6W2P4 L.wav,Raorchestes tuberohumorous,0.9948,False
+C3R6W2P4 R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R6W2P5 L.wav,Raorchestes tuberohumorous,0.9971,False
+C3R6W2P5 Rmp3.wav,Raorchestes tuberohumorous,0.9964,False
+C3R7W1P1L.wav,Raorchestes tuberohumorous,0.9944,False
+C3R7W1P1R.wav,Raorchestes tuberohumorous,0.995,False
+C3R7W1P2L.wav,Raorchestes tuberohumorous,0.9922,False
+C3R7W1P2R.wav,Raorchestes tuberohumorous,0.9974,False
+C3R7W1P3L.wav,Raorchestes tuberohumorous,0.9972,False
+C3R7W1P3R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R7W1P4L.wav,Raorchestes tuberohumorous,0.9981,False
+C3R7W1P4R.wav,Raorchestes tuberohumorous,0.9988,False
+C3R7W1P5L.wav,Raorchestes tuberohumorous,0.9971,False
+C3R7W1P5R.wav,Raorchestes tuberohumorous,0.9826,False
+C3R7W2P1L.wav,Raorchestes tuberohumorous,0.9955,False
+C3R7W2P1R.wav,Raorchestes tuberohumorous,0.9958,False
+C3R7W2P2L.wav,Raorchestes tuberohumorous,0.9966,False
+C3R7W2P2R.wav,Raorchestes tuberohumorous,0.9953,False
+C3R7W2P3L.wav,Raorchestes tuberohumorous,0.9967,False
+C3R7W2P3R.wav,Raorchestes tuberohumorous,0.9984,False
+C3R7W2P4L.wav,Raorchestes tuberohumorous,0.995,False
+C3R7W2P4R.wav,Raorchestes tuberohumorous,0.9943,False
+C3R7W2P5L.wav,Raorchestes tuberohumorous,0.9806,False
+C3R7W2P5R.wav,Raorchestes tuberohumorous,0.9945,False
+C3R9W1P1 L.wav,Raorchestes tuberohumorous,0.9943,False
+C3R9W1P1 R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R9W1P2 L.wav,Raorchestes tuberohumorous,0.9937,False
+C3R9W1P2 R.wav,Raorchestes tuberohumorous,0.9966,False
+C3R9W1P3 L.wav,Raorchestes tuberohumorous,0.9894,False
+C3R9W1P3 R.wav,Raorchestes tuberohumorous,0.9955,False
+C3R9W1P4 L.wav,Raorchestes tuberohumorous,0.996,False
+C3R9W1P4 R.wav,Raorchestes tuberohumorous,0.9965,False
+C3R9W1P5 L.wav,Raorchestes tuberohumorous,0.9949,False
+C3R9W1P5 R.wav,Raorchestes tuberohumorous,0.9962,False
+C3R9W2P1 L.wav,Raorchestes tuberohumorous,0.9454,False
+C3R9W2P1 R.wav,Raorchestes tuberohumorous,0.9443,False
+C3R9W2P2 L.wav,Raorchestes tuberohumorous,0.9757,False
+C3R9W2P2 R.wav,Raorchestes tuberohumorous,0.9981,False
+C3R9W2P3 L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R9W2P3 R.wav,Raorchestes tuberohumorous,0.9975,False
+C3R9W2P4 L.wav,Raorchestes tuberohumorous,0.9829,False
+C3R9W2P4 R.wav,Raorchestes tuberohumorous,0.998,False
+C3R9W2P5 L.wav,Raorchestes tuberohumorous,0.9973,False
+C3R9W2P5 R.wav,Raorchestes tuberohumorous,0.9945,False
