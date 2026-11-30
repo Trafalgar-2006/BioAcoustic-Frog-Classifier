@@ -3,6 +3,7 @@ data/raw/
 data/_coorg_extracted/
 data/_xc_temp/
 data/_inat_temp/
+data/*.zip
 data/processed/**/*.wav
 data/unclassified/**/*.wav
 data/spectrograms/
@@ -51,3 +52,4 @@ desktop.ini
 *.tmp
 fix_excel.py
 test_api.py
+.claude/
